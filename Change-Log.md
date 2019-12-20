@@ -1,28 +1,20 @@
 > COVERING VERSION 4.2 THROUGH CURRENT
 
-# 4.5
-6/20/2018
+# 4.5 -> 4.5.9
+6/20/2018 -> 8/27/2018
 
 * Lightning Support for Autocomplete
-
-# 4.5.8 to 4.5.9
-8/24/2018 to 8/27/2018
-
 * Lightning Verification Popup Fix
 * SOQL call reduction in triggers
 * Bad/Blank Status updates
 * Fix for "United States of America" country addresses going to the International verification.	
 
-# 4.6
-9/13/2018
+# 4.6 -> 4.6.1
+9/13/2018 -> 9/19/2018
 
 * Standard USA Name option
 * 1-line Verification Option
 * States in Countries restriction	
-
-# 4.6.1
-9/19/2018
-
 * Added America and Murica to names for the USA	
 
 # 4.7
@@ -30,57 +22,41 @@
 
 * 1001 object fix	
 
-# 4.8
-10/11/2018
+# 4.8 -> 4.8.3
+10/11/2018 -> 10/17/2018
 
 * Phone Verifications in BETA
 * Spanish Lead Translations
-
-# 4.8.3
-10/17/2018
-
 * zip code 5-digits only option	
 
-# 4.9
-11/14/2018
+# 4.9 -> 4.9.3
+11/14/2018 -> 11/21/2018
 
 * Account and Contact Spanish Translation
 * Island data (US and Spanish islands only)
 * Verify Multiple Lightning	
-
-# 4.9.2 to 4.9.3
-11/17/2018 to 11/21/2018
-
 * Autopopulate in Lightning stop record creation with bad address
 * Restrict unnecessary batches from triggers
 * Stop creation of records in Classic if address not verified (option)	
 
-# 4.10
-11/23/2018
+# 4.10 -> 4.10.6
+11/23/2018 -> 12/11/2018
 
 * Protected option for objects of over 200,000 records	
-
-# 4.10.4 to 4.10.6
-12/6/2018 to 12/11/2018
-
 * Speed improvement: one-time load of object fields rather than for each mapped field	
 * Removal of batch restriction up to 50000 per batch job
 
-# 4.11
-12/12/2018
+# 4.11 -> 4.11.13
+12/12/2018 -> 1/8/2018
 
 * New "Did You Mean" Google feature when verification fails
 * removal of all optional fields from Account, Contact, Lead, 
 * International Verification Improvements with multiple address suggestions
-
-# 4.11.1 to 4.11.13
-12/13/2018 to 1/8/2019
-
 * Additional DoYouMean functionality for deeper finding of addresses
 * Fix for hard-coded address names. 
 
-# 4.12
-1/15/2019
+# 4.12 -> 4.12.2
+1/15/2019 -> 1/16/2019
 
 * Optional Street 2 with Autocomplete
 * Optional Long State Name (BETA)
@@ -88,10 +64,6 @@
 * New VisualForce Buttons for Classic
 * Support for Verifications via Flow
 * New List Verification Buttons without JavaScript
-
-# 4.12.2
-1/16/2019
-
 * Support for Person Accounts with Flow Verifications
 
 # 4.17
@@ -125,14 +97,10 @@
 * Cleaned out old static resources
 * VerifyActivities Page	
 
-# 5.0 (MAJOR RELEASE)
-3/26/2019
+# 5.0 (MAJOR RELEASE) -> 5.0.11
+3/26/2019 to 12/18/2019
 
 * Major release for Sandboxes, with updated Implementation Guide	
-
-# 5.0.1 to 5.0.11
-3/29/2019 to 12/18/2019
-
 * Lightning Component v45 Security Update
 * SearchPlace page restore (BETA) 
 * Process Test Fix	
@@ -150,37 +118,82 @@
 
 * Page Layout Sync for Platform Users
 
-# 5.2
-5/23/2019
+# 5.2 -> 5.2.2
+5/23/2019 -> 6/25/2019
 
 * Phone Verifications Individual and Bulk, Lightning and Classic
-
-# 5.2.1 to 5.2.2
-5/23/2019 to 6/25/2019
-
 * Footnote wording
 * Partial Status Support
 * Queue Warning 5 minute filter	
 * New Island Cities
 
-# 5.3
-6/4/2019
+# 5.3 -> 5.3.27
+6/4/2019 -> 11/7/2019
 
 * Email Verifications
 * Google Places Data Augmentation
 * Lightning Configuration Management
-
-# 5.3.1 to 5.3.27
-6/5/2019 to 11/7/2019
-
 * Reset Default Addresses button enabling (was commented)
 * Generalization of Create Resource for Classic autocomplete pages
 
+# 5.4 -> 5.4.4
+8/17/2019 -> 8/20/2019
 
+* New Contact component
+* Zip Plus 4 Field
+* Separate Unit Field
+* AutoComplete Fixes
+* Tweak to Unit Separate Field
 
+# 5.9 -> 5.9.11
+8/27/2019 -> 9/26/2019
 
+* New Autocomplete Option for copying billing to mailing addresses
+* Flow function now returning time zone, latitude and longitude	
+* Expansion of "Do Not Check" option
+* Speed improvement for Lightning components with blank addresses
+* Insert speed improvements
+* Edit Lightning Component speed improvements to match Insert component
+* Account billing to Contact mailing address verification copy
+* Email error handling for Licensing
+* Autocomplete Edit Fix
 
+# 5.10
+9/7/2019
 
+* Account/Contact Verification Copy
+* SmartyStreets AutoComplete Pro support
+* AutoComplete Blank address support
+* Fixes for large batch jobs
+* AutoComplete performance improvements	
 
+# 5.11
+10/16/2019
 
+* Code Consolidation
+* New dynamic Verification Lightning Component
+
+# 5.12
+10/23/2019
+
+* International Phone Verification Fixes
+* Low Address Precision Fixes
+* Fixes for Orgs with 20,000+ users
+
+# 5.13
+10/29/2019
+
+* Batch Email Error reworking
+
+# 5.14 -> 5.14.10
+11/11/2019 -> 12/20/2019
+
+* Autocomplete test Endpoints
+* FedEx Address Standards option	
+* Autocomplete on USA only
+* Autocomplete Key Fix
+* Error Log populated on manual verifications
+* Is Person Account Error Patch
+* AutoVerify Copy Fix
+* fixed null geocoding reply on some international addresses
 
