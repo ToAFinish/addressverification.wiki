@@ -1,6 +1,6 @@
 > COVERING VERSION 4.2 THROUGH CURRENT
 
-# 4.5 -> 4.5.9
+# 4.5 (to 4.5.9)
 6/20/2018 -> 8/27/2018
 
 * Lightning Support for Autocomplete
@@ -9,7 +9,7 @@
 * Bad/Blank Status updates
 * Fix for "United States of America" country addresses going to the International verification.	
 
-# 4.6 -> 4.6.1
+# 4.6 (to 4.6.1)
 9/13/2018 -> 9/19/2018
 
 * Standard USA Name option
@@ -22,14 +22,14 @@
 
 * 1001 object fix	
 
-# 4.8 -> 4.8.3
+# 4.8 (to 4.8.3)
 10/11/2018 -> 10/17/2018
 
 * Phone Verifications in BETA
 * Spanish Lead Translations
 * zip code 5-digits only option	
 
-# 4.9 -> 4.9.3
+# 4.9 (to 4.9.3)
 11/14/2018 -> 11/21/2018
 
 * Account and Contact Spanish Translation
@@ -39,14 +39,14 @@
 * Restrict unnecessary batches from triggers
 * Stop creation of records in Classic if address not verified (option)	
 
-# 4.10 -> 4.10.6
+# 4.10 (to 4.10.6)
 11/23/2018 -> 12/11/2018
 
 * Protected option for objects of over 200,000 records	
 * Speed improvement: one-time load of object fields rather than for each mapped field	
 * Removal of batch restriction up to 50000 per batch job
 
-# 4.11 -> 4.11.13
+# 4.11 (to 4.11.13)
 12/12/2018 -> 1/8/2018
 
 * New "Did You Mean" Google feature when verification fails
@@ -55,7 +55,7 @@
 * Additional DoYouMean functionality for deeper finding of addresses
 * Fix for hard-coded address names. 
 
-# 4.12 -> 4.12.2
+# 4.12 (to 4.12.2)
 1/15/2019 -> 1/16/2019
 
 * Optional Street 2 with Autocomplete
@@ -97,7 +97,7 @@
 * Cleaned out old static resources
 * VerifyActivities Page	
 
-# 5.0 (MAJOR RELEASE) -> 5.0.11
+# 5.0 (MAJOR RELEASE) to 5.0.11
 3/26/2019 to 12/18/2019
 
 * Major release for Sandboxes, with updated Implementation Guide	
@@ -118,7 +118,7 @@
 
 * Page Layout Sync for Platform Users
 
-# 5.2 -> 5.2.2
+# 5.2 (to 5.2.2)
 5/23/2019 -> 6/25/2019
 
 * Phone Verifications Individual and Bulk, Lightning and Classic
@@ -127,7 +127,7 @@
 * Queue Warning 5 minute filter	
 * New Island Cities
 
-# 5.3 -> 5.3.27
+# 5.3 (to 5.3.27)
 6/4/2019 -> 11/7/2019
 
 * Email Verifications
@@ -136,7 +136,7 @@
 * Reset Default Addresses button enabling (was commented)
 * Generalization of Create Resource for Classic autocomplete pages
 
-# 5.4 -> 5.4.4
+# 5.4 (to 5.4.4)
 8/17/2019 -> 8/20/2019
 
 * New Contact component
@@ -145,7 +145,7 @@
 * AutoComplete Fixes
 * Tweak to Unit Separate Field
 
-# 5.9 -> 5.9.11
+# 5.9 (to 5.9.11)
 8/27/2019 -> 9/26/2019
 
 * New Autocomplete Option for copying billing to mailing addresses
@@ -185,7 +185,7 @@
 
 * Batch Email Error reworking
 
-# 5.14 -> 5.14.10
+# 5.14 (to 5.14.10)
 11/11/2019 -> 12/20/2019
 
 * Autocomplete test Endpoints
