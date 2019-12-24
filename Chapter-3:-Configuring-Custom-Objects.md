@@ -249,4 +249,7 @@ Rules and click on the “New Rule” button to get started.
 
 3)	Name the rule and change the **Evaluation Criteria** to **“created, and every time it’s edited.”**  Then change the** Rule Criteria** to **“formula evaluates to true” **and now you need to create a formula using the **isChanged()** function to determine if any of the address fields were changed.  See the example below.
 
+![image](https://user-images.githubusercontent.com/6853052/71415143-44ca4f00-2680-11ea-9932-f4464013272b.png)
+
+4)	After making sure that your formula is correct, press the Save & Next button.  Then, from the Add Workflow Options dropdown, select Field Update. 
 
