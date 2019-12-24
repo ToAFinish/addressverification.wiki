@@ -35,4 +35,18 @@ We are not guaranteeing our clients will never see a bug or have to rethink init
 > * Test us. Allow us to show you the difference of doing work To A Finish™.
 You can find more about To A Finish at www.toafinish.com
 
+![src9](https://user-images.githubusercontent.com/6853052/67548705-1b448400-f720-11e9-9006-87bdbe1cadea.png)
+
+> When you finish a thing you ought to be able to say to yourself: "There, I am willing to stand for that piece of work. It is not pretty well done; it is done as well as I can do it; done to a complete finish. I will stand for that. I am willing to be judged by it."                      
+## - O.S. Marden
+
+> # Introducing the Address Verification App
+
+Features a very simple way to cleanse addresses within your Salesforce or Force.com system. Automatically, or with the touch of a button, addresses on the current record are verified and cleansed. Works in standard or custom objects. 
+> _Try it for free for 30 days!  (On the Annual pricing package only…)_
+
+This app works with the top-rated SmartyStreets Address Cleansing service.  It can also work with various other APIs for data augmentation, including company, phone, and soon email verifications as well.
+
+
+
 
