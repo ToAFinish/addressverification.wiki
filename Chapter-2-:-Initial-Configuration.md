@@ -12,3 +12,6 @@ Click on the “Configure” link next to the Address Verification package.
 
 The first step is to create an account with SmartyStreets.  Setting up this account is free, quick and painless (only the first name, email address, and password are necessary) and you will be presented with a key, which is necessary for the following step.
 > ![image](https://user-images.githubusercontent.com/6853052/71411065-d1b7dd00-266d-11ea-9859-eb709c63e7c3.png)
+
+This will take you to www.smartystreets.com/pricing and you can then click on the Start Now button by the free plan to get started.  
+> * _*** We recommend starting with the free plan and then either purchasing a plan through us in order to get a discount on the app, or purchasing a plan through SmartyStreets.**_
