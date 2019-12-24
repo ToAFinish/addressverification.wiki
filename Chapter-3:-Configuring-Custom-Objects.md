@@ -185,6 +185,8 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 
 > *  * Note: To ensure that you have located all areas in the code that need attention, do a search for "__c", which indicates a custom object or field.  Replace the name of the field in the code with the name in your custom object.
 
+![image](https://user-images.githubusercontent.com/6853052/71414859-ed77af00-267e-11ea-9df1-caeb52b79bcd.png)
+
 9) **Go back to Setup -> Object Manager -> Creates -> Custom Object  .**
 
 10) Scroll down to the "Buttons, Links, and Actions" section and click on the "New Action" button.
@@ -194,3 +196,4 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 12) Now edit the Page Layout for your custom object.  If you have multiple layouts, you will need to do this several times.  Go to the " Salesforce Mobile and Lightning Experience Actions " menu at the top and find the Action you just created.  Drag it down into the "Salesforce 1 and Lightning Actions" section.
 
 > *  * Note: if the "Salesforce Mobile and Lightning Experience Actions" section is closed, you might need to open it for updates.
+
