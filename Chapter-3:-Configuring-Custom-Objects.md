@@ -240,3 +240,13 @@ An easy way to mark a record as needing verification is via a workflow rule.  Th
 > * *Note: You could also use the newer Process Builder for this task, but we are not currently recommending it as the errors when these processes don’t work are harder to manage.  However, it appears that Processes have more of a future than Workflow Rules, so if you are already using them, please add this to your feature list.
 
 1) To build it with Workflow Rules, **go to Setup -> Process Automation -> Workflow **
+
+![image](https://user-images.githubusercontent.com/6853052/71415048-f0bf6a80-267f-11ea-9178-c096fcdd5f8e.png)
+
+Rules and click on the “New Rule” button to get started.
+
+2)	On the next screen select the **Object** where your custom address is, and then press the Next button.
+
+3)	Name the rule and change the **Evaluation Criteria** to **“created, and every time it’s edited.”**  Then change the** Rule Criteria** to **“formula evaluates to true” **and now you need to create a formula using the **isChanged()** function to determine if any of the address fields were changed.  See the example below.
+
+
