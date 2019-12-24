@@ -43,3 +43,4 @@ After bringing in as many fields as desired, the most important and only require
 
 > You may also want to drag down the **Account History** related list, so that you can see the field changes.
 
+> ![image](https://user-images.githubusercontent.com/6853052/71413387-f87b1100-2677-11ea-86a3-df4031d4b4a8.png)
