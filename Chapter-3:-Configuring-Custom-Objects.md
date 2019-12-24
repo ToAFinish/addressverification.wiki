@@ -208,3 +208,35 @@ A custom button must be created on the object to launch the address verification
 ![image](https://user-images.githubusercontent.com/6853052/71414961-6f67d800-267f-11ea-81ce-b705a100875e.png)
 
 
+First, create a simple Visualforce page by going to Setup  App Setup  Develop  Visualforce pages, and press the “New” button.  Then, paste the code below into the page area:
+
+```javascript
+<apex:page standardController="Object_Name__c" sidebar="false">
+    <smartystreets:VerifyAddresses />
+</apex:page>
+
+```
+Replace the highlighted “Object_Name__c” with the API name of the custom or standard object.
+
+Next, go to the object you want to verify, and find the “Buttons, Links and Actions” section and then create a new button.  Set it as a “Detail Page Button” and have the behavior “Display in Existing Window without sidebar or header” and under the Content Source, select “Visualforce Page” and then select the page you created in the steps above.
+
+Now, you will need to add this button to the layout, and you are good to go!
+
+
+
+A word about JavaScript buttons.  We still provide the code for JavaScript buttons in our repository.  These can be used in Classic Salesforce, but are no longer recommended by Salesforce.  If you are currently using Classic, it is OK to stay with them as they provide a somewhat faster experience, but our recommendation is to move to either a Lightning Component or a Visualforce page as described above.
+
+> # Setup for All Scenarios
+
+### Un-verifying Records On Change
+
+Now that we have a button to verify the record, we need to automate one very important feature: we need to make sure that addresses are only verified when we need them to.
+We have two options: Trigger (must be coded in a Sandbox first) or Workflow rule.
+
+### Option 1: Flagging Addresses Un-Verified via Workflow Rule
+
+An easy way to mark a record as needing verification is via a workflow rule.  This option might be preferable for the learned point-and-click administrator, or someone who is good at formulas and simply prefers configuration via clicks vs. code.
+
+> * *Note: You could also use the newer Process Builder for this task, but we are not currently recommending it as the errors when these processes don’t work are harder to manage.  However, it appears that Processes have more of a future than Workflow Rules, so if you are already using them, please add this to your feature list.
+
+1) To build it with Workflow Rules, **go to Setup -> Process Automation -> Workflow **
