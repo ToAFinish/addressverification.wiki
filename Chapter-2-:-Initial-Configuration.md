@@ -71,4 +71,8 @@ fixed name for USA verifications | By default when you verify an address in the 
 **only use states in these countries (use for country/state picklists only)** | When using Country/State picklists, Salesforce enforces the list of States that you set up.  So, if SmartyStreets returns a value for a Region/State that is slightly different from what is configured, then Salesforce will reject the update.  It is recommended that you populate this field so that only the countries you list will use States.Note: use ISO 2-character country codes (can be found online.)  Include the US.  For example, if you are maintaining lists of States/Regions in the United Kingdom, France and Spain, you would enter: US, GB, FR, ES in this field.
 **auto-fill country** | If you are using international verifications, you will notice that the countries come back with the standardized 2-character ISO abbreviation.  With this option checked, the country designations returned by SmartyStreets will be converted to their full Country names when they are verified.  For example, CA would become Canada, and BA would become Bosnia and Herzegovina.
 
-Note that this will only work on new verifications; it will not clean up your existing data unless you re-verify it.
+> * _**Note that this will only work on new verifications; it will not clean up your existing data unless you re-verify it.**_
+
+> # Setting Up Default Addresses
+
+Now we must set up the addresses that the Address Verification app will support.  Click on the "Manage Addresses" subtab in the Setup page, and then press the Create Default Addresses button in order to create the list of 5 or 6 default addresses.  (There will be one additional if you have the “Person Accounts” feature turned on.)
