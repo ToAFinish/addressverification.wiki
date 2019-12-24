@@ -109,7 +109,7 @@ Clean Street | Populated with a stripped-down version of the street address, cal
 Time Zone | 	
 DST | Daylight Savings?
 UTC Offset | Number of hours from the UTC standard.  Used along with DST to calculate the current address.
-Barcode	Barcode value, used in a formula field to visually create a barcode.
+Barcode | Barcode value, used in a formula field to visually create a barcode.
 Urbanization | Designation only for Puerto Rico
 RDI | Residential Delivery Indicator (Residential vs Commercial)
 Latitude | 	
@@ -124,6 +124,31 @@ Footnotes | Notes about the verification that was performed
 Internal Zip Code Database Fields | 
 Area Code(s) | Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  Valid Phone Area Code(s) for the zip code.
 Urban Area (Code) | Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  
-Urban Area Name	Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  Description of the code.  If used, must include also a field for the Urban Area Code.
+Urban Area Name | Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  Description of the code.  If used, must include also a field for the Urban Area Code.
 International Only Fields |  
 Organization | Seldom populated. The name of the recipient, firm, or company at this address
+
+Option | Notes about the field
+------ | ---------------------
+Address Precision | How precise is the address?  From best to worst:  Delivery Point — rooftop level, Premise — property or building level, Thoroughfare — street level, Locality — city or town level, Administrative Area — state or province level, None — unknown address
+Administrative Area | The most common administrative division within a country (e.g. Region)
+Geocode Precision | How precise is the geocoding of the address?  Same values as the Address Precision.
+Premise	Alphanumeric code pertaining to an individual location
+Premise Extra | Extra information about the premise that is not necessarily authoritative but might still be useful
+Sub Building Number | The alphanumeric component of the sub building
+Sub Building Type | The leading sub-building type of the sub building
+Super Administrative Area | The largest administrative division within a country
+Thoroughfare Name | The name component of the thoroughfare
+Address Options | 
+Don't Overwrite Street1	| Will not overwrite the entered Street line with what SmartyStreets returns.
+Don't Overwrite City | Will not overwrite the entered City with what SmartyStreets returns.
+Don't Overwrite State | Will not overwrite the entered State with what SmartyStreets returns.
+Don't Overwrite Zip Code | Will not overwrite the entered Postal/Zip Code with what SmartyStreets returns.
+Only 5 Digits on Zip Code | Will only populate the first 5 digits of the Zip Code (not the additional 4 digits)
+Clean Address Prior to Verification | With this option selected, the field indicated in the “Clean Street” (see above) will be populated with a 
+Remove Additional Info from Street 1 | With this option selected, will try to remove anything that doesn’t look like it is part of the address from the Street 1 field prior to sending it to SmartyStreets.
+Clear all verified fields after address change | Typically when the Street, City, State or Zip fields are changed, only the Verified and Return Code are modified.  If this is selected, then all configured fields are cleared.
+Stop record creation on bad addresses (Autocomplete only) | When using the AutoComplete feature, checking this box will remove the “Use as Is” button when an address is not able to be verified. 
+Use Street 2 with Autocomplete | Adds a field for Street 2 in the AutoComplete function.  For this to work, you also need to select a Street 2 field to populate.
+Use Internal Zip Database (BETA) | When this is selected, following fields will be populated IF they are configured above and are blank prior to the update/insert: City, State, County, Area Codes, County FIPs, Urban Area Code and Urban Area Name.
+Allow Verifications with no Street (BETA) | Will use the SmartyStreets ZipCode Lookup API to verify only City, State and Zip Code fields if the Street is not populated.  Please realize that this will count as a verification the same as any other, even though it has very little information.
