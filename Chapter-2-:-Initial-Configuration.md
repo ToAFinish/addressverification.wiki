@@ -23,6 +23,8 @@ This will take you to www.smartystreets.com/pricing and you can then click on th
 
 > ![image](https://user-images.githubusercontent.com/6853052/71411190-6ae6f380-266e-11ea-9839-81e66895315e.png)
 
-Fill out the required fields and press the Create Account button.
+Fill out the required fields and press the **Create Account** button.
 
-You should be taken to the Account page.  If not, press the Account button at the top to go there.  Now, click on the API Keys menu option, and then under “Secret Keys”, you will see your keys.  You can press the Create new key button if you do not wish to use the one that was created for you.
+You should be taken to the Account page.  If not, press the **Account button** at the top to go there.  Now, click on the **API Keys** menu option, and then under “Secret Keys”, you will see your keys.  You can press the Create new key button if you do not wish to use the one that was created for you.
+
+
