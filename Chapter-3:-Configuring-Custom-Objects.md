@@ -270,4 +270,27 @@ This trigger unchecks the verified flag whenever the address is updated again.  
 
 ![image](https://user-images.githubusercontent.com/6853052/71415265-e05bbf80-2680-11ea-8786-4103dc6c4eb5.png)
 
+When you press the “New” button, a blank textbox will come up.  Paste the Apex code that you can find in the “triggers” folder on our GitHub.com repository, linked to below.  The code from a file called **resetAddressFlag** should be pasted entirely inside the available text area and then modified to match the custom object that contains the address you want to verify.  
+For example, in the example code you will pull from GitHub.com, you will want to make the following changes:
 
+1.	All instances of **Office__c** will need to be replaced with the API Name of the custom object.
+
+2.	Four field names will possibly need to be updated, depending on the names of those fields within the custom object: Street__c, Zip__c, City__c, and State__c.
+
+
+GitHub.com Address Verification Sample Code Repository | 
+------------------------------------------------------ | 
+https://github.com/ToAFinish/addressverification | 
+
+
+> When finished, press the Save button, and the trigger is now ready to run every time a record is updated.
+
+> * •	Note: The next chapter explains how to verify in a list or automatically.
+
+### Turning on Field History Tracking
+
+Turning on the field history is very similar to what is done for standard objects.  The exception being that custom addresses usually have individual fields for Street, City, State, Zip and Country.  For effective tracking, all of these should be turned on.  
+
+### Modifying the Layout
+
+Modifying the layout for a custom object is exactly the same as what is done for a standard object.  
