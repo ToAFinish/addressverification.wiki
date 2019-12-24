@@ -44,3 +44,10 @@ After bringing in as many fields as desired, the most important and only require
 > You may also want to drag down the **Account History** related list, so that you can see the field changes.
 
 > ![image](https://user-images.githubusercontent.com/6853052/71413387-f87b1100-2677-11ea-86a3-df4031d4b4a8.png)
+
+After making these changes, save the layout and you are finished.
+The same basic steps apply to the contact and lead objects.
+
+### Adding Address Verification for Lists
+
+You can set up a button to verify multiple addresses at one time from a standard Salesforce.com list.  Please see the first part of Chapter 4 for instructions on setting this up.
