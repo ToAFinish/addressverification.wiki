@@ -253,3 +253,19 @@ Rules and click on the “New Rule” button to get started.
 
 4)	After making sure that your formula is correct, press the Save & Next button.  Then, from the Add Workflow Options dropdown, select Field Update. 
 
+![image](https://user-images.githubusercontent.com/6853052/71415189-7a6f3800-2680-11ea-8c79-d31f47701561.png)
+
+5)	Enter a Name and Unique Name for the field update, and then select the **Field to Update**.  This must be the checkbox field indicating if an address is verified, that is configured in the Setup page for this address.  Next, select “False” in the **Checkbox Options section**, and Save.
+
+6)	On the next page click **Done** and then back at the main rule page, click the **Activate button**.
+You are now ready to test this workflow rule by going to a custom record that is already verified and changing one of the address fields.  When you save, the “Verified” flag field should be set to False.
+
+### Option 2: Flagging Addresses Un-Verified via Trigger
+
+The custom trigger is very simple in what it does, though a bit harder to set up because it requires creating the trigger in a sandbox and then deploying to production.
+
+Basically, the Address Verify button will only work if the “Address Verified” field is unchecked.  That is done in order to minimize the number of API calls you make.   Every time the Verify Address button is pressed and there is successful address verification, we check the box, stating that the address has been verified and does not need to be verified again.
+
+This trigger unchecks the verified flag whenever the address is updated again.  This is important to do so that the address does not say it is verified, when in fact, changes have been made to it, and the final version has never been verified.
+
+
