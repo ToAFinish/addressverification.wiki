@@ -94,3 +94,37 @@ State | Required
 Zip Code | Required
 Verified | Required. Checkbox field that will be checked when an address is verified.  This is used to ensure that it is not verified again if a verification process is run against the record.
 Last Verified | Required. Date/Time field that keeps track of the last time the address was verified.  (Even if it is no longer verified.)
+
+>.
+Option | Notes about the field
+------ | ---------------------
+Return Code | Required. This field will be populated with the result of the verification once it is attempted.  Values will be one of these: Confirmed, Not Confirmed, Confirmed - By Dropping Secondary Info, Confirmed - Missing Secondary Info, or Not Submitted.
+Street2 | Second line of the address. If no field selected, then the 2nd line of the address will be put on the end of the first Street field.
+Unit | Apartment or Suite number
+County | 
+County FIPs Code | 	
+Country | 
+Island | This information is not from SmartyStreets, and only supports the Hawaiian and two sets of Spanish islands.
+Do Not Verify | Checkbox field that can be used to ensure the particular record is not verified.
+Clean Street | Populated with a stripped-down version of the street address, calculated manually, to be used in matching addresses against other records.
+Time Zone | 	
+DST | Daylight Savings?
+UTC Offset | Number of hours from the UTC standard.  Used along with DST to calculate the current address.
+Barcode	Barcode value, used in a formula field to visually create a barcode.
+Urbanization | Designation only for Puerto Rico
+RDI | Residential Delivery Indicator (Residential vs Commercial)
+Latitude | 	
+Longitude | 	
+Record Type | Accuracy of verification in descending order: (F)irm, (G)eneral Delivery, (H)igh-Rise, (P).O. Box, (R)ural Route, and (S)treet.
+Carrier Route | 
+Congressional District | 	
+Is Active? | From the USPS, currently delivering mail at this address.
+Is Vacant? | From the USPS, have delivered mail, but marked vacant after nobody picked up for a certain amount of days.
+Verification Used | Which verification service was used: SmartyStreets, Google, or UPS
+Footnotes | Notes about the verification that was performed
+Internal Zip Code Database Fields | 
+Area Code(s) | Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  Valid Phone Area Code(s) for the zip code.
+Urban Area (Code) | Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  
+Urban Area Name	Not from SmartyStreets.  Only available with the optional internal Zip Code Database.  Description of the code.  If used, must include also a field for the Urban Area Code.
+International Only Fields |  
+Organization | Seldom populated. The name of the recipient, firm, or company at this address
