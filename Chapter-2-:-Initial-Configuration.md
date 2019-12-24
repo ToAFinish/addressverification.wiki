@@ -76,3 +76,21 @@ fixed name for USA verifications | By default when you verify an address in the 
 > # Setting Up Default Addresses
 
 Now we must set up the addresses that the Address Verification app will support.  Click on the "Manage Addresses" subtab in the Setup page, and then press the Create Default Addresses button in order to create the list of 5 or 6 default addresses.  (There will be one additional if you have the “Person Accounts” feature turned on.)
+
+![image](https://user-images.githubusercontent.com/6853052/71411757-a5519000-2670-11ea-9a30-44482048a4d4.png)
+
+### Editing Existing Addresses
+
+If you click the **Edit** link on any of the addresses, a popup will show you many different fields and options.  Following is a description of all fields:
+
+Option | Notes about the field
+------ | ---------------------
+Name | Can be anything you want
+Object | Select the object that you want to create an address for.  If it is not on the list, close the popup and use the Add Supported Object button to add the object.
+Active? | Unchecking this field will turn off any verification of the current address.  This has the same effect as deleting the address record from the list, but allows you to return and make it active at a later date.
+Street | Required
+City | Required
+State | Required
+Zip Code | Required
+Verified | Required. Checkbox field that will be checked when an address is verified.  This is used to ensure that it is not verified again if a verification process is run against the record.
+Last Verified | Required. Date/Time field that keeps track of the last time the address was verified.  (Even if it is no longer verified.)
