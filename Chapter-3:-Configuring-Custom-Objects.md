@@ -198,3 +198,11 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 > *  * Note: if the "Salesforce Mobile and Lightning Experience Actions" section is closed, you might need to open it for updates.
 
 > ![image](https://user-images.githubusercontent.com/6853052/71414912-2c0d6980-267f-11ea-8519-57e1406901e8.png)
+
+13) Now switch to Lightning and you can test the button.  You can also test it on Salesforce Mobile.
+> # Classic Setup
+### Creating the Custom “Verify” Button
+
+A custom button must be created on the object to launch the address verification, and then added to the layout.
+
+
