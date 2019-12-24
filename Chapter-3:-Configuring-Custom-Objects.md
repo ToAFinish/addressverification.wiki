@@ -61,3 +61,64 @@ Urban Area Code	| Text (10) | Code for the primary Urban Area for the zip code, 
 Urban Area Name	| Text (255) | Primary Urban Area Name/Description for the Urban Area Code for the zip code.  Must be used together with the Urban Area Code, as it is populated from the code.
 
 
+### Current Time Formula
+
+> To use this formula, please replace **“HOUROFFSET”** with the API name of the field containing the numeric offset from UTC official time, and **“DAYLIGHTSAVINGS”** with the checkbox field containing a TRUE or FALSE value for daylight savings.  This formula will only work for time in the US.
+
+```javascript
+IF(ISBLANK(HOUROFFSET), "",
+  IF (AND( DAYLIGHTSAVINGS, 
+        TODAY() >= 
+        CASE(MOD(DATE(YEAR(TODAY()),3,8) - DATE(1900,1,7),7), 
+        0, DATE(YEAR(TODAY()),3,8), 
+        1, DATE(YEAR(TODAY()),3,8)+6, 
+        2, DATE(YEAR(TODAY()),3,8)+5, 
+        3, DATE(YEAR(TODAY()),3,8)+4, 
+        4, DATE(YEAR(TODAY()),3,8)+3, 
+        5, DATE(YEAR(TODAY()),3,8)+2, 
+        DATE(YEAR(TODAY()),3,8)+1), 
+        TODAY() <
+        CASE(MOD(DATE(YEAR(TODAY()),11,1) - DATE(1900,1,7),7), 
+        0, DATE(YEAR(TODAY()),11,1), 
+        1, DATE(YEAR(TODAY()),11,1)+6, 
+        2, DATE(YEAR(TODAY()),11,1)+5, 
+        3, DATE(YEAR(TODAY()),11,1)+4, 
+        4, DATE(YEAR(TODAY()),11,1)+3, 
+        5, DATE(YEAR(TODAY()),11,1)+2, 
+        DATE(YEAR(TODAY()),11,1)+1)),
+    /* CALCULATE FOR IT BEING CURRENTLY DST */
+    MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 6, 2 ) & "/" &
+    MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 9, 2 ) & "/" &
+    LEFT( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 4 ) & " " &
+    TEXT(
+      IF(
+        OR(
+          VALUE( MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 12, 2 ) ) = 0,
+          VALUE( MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 12, 2 ) ) = 12), 12,
+            VALUE( MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 12, 2 ) ) -
+            IF( VALUE( MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 12, 2 ) ) < 12, 0, 12 )
+      )
+    )
+    &":"& MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 15, 2 ) &" "&
+    IF( VALUE( MID( TEXT( NOW()+ (HOUROFFSET +1) /24 ), 12, 2 ) ) < 12, "AM", "PM"
+    ),
+    /* CALCULATE FOR IT NOT BEING CURRENTLY DST */
+    MID( TEXT( NOW()+ HOUROFFSET /24 ), 6, 2 ) & "/" &
+    MID( TEXT( NOW()+ HOUROFFSET /24 ), 9, 2 ) & "/" &
+    LEFT( TEXT( NOW()+ HOUROFFSET /24 ), 4 ) & " " &
+    TEXT(
+      IF(
+        OR(
+          VALUE( MID( TEXT( NOW()+ HOUROFFSET /24 ), 12, 2 ) ) = 0,
+          VALUE( MID( TEXT( NOW()+ HOUROFFSET /24 ), 12, 2 ) ) = 12), 12,
+            VALUE( MID( TEXT( NOW()+ HOUROFFSET /24 ), 12, 2 ) ) -
+            IF( VALUE( MID( TEXT( NOW()+ HOUROFFSET /24 ), 12, 2 ) ) < 12, 0, 12 )
+      )
+    )
+    &":"& MID( TEXT( NOW()+ HOUROFFSET /24 ), 15, 2 ) &" "&
+    IF( VALUE( MID( TEXT( NOW()+ HOUROFFSET /24 ), 12, 2 ) ) < 12, "AM", "PM"
+    )
+  )
+)
+```
+
