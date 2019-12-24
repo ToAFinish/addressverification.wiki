@@ -31,10 +31,16 @@ You should be taken to the Account page.  If not, press the **Account button** a
 
 > Copy the **Auth ID** and **Auth Token** to a text file.  These are the codes you will need in the next step
 
-###Enabling Autocomplete
+### Enabling Autocomplete
 
 Using the Lightning Components for creating and updating records while verifying addresses needs some additional setup.  As well, in Salesforce Classic, replacing standard Salesforce edit pages with custom Visualforce ones including an auto-complete+verify feature is available also available, but needs a significant amount of setup. 
 
 To use the autocomplete feature, you must first set up a Website Key in your SmartyStreets account.  But to do that, you must know which Salesforce instance you are on.  You will create the Website Key based on that information.  
 One way to figure it out is to go to: https://status.salesforce.com/status and use the "Search Instance or Domain" feature.  It will allow you to enter your custom domain and then tell you which is your Salesforce instance.  To know what to enter here, you need to copy the URL when you are in Salesforce and find the custom “domain” part of it.  For example, in this URL we have highlighted the part that is the custom domain:
+
+> https://yourcompany.lightning.force.com/lightning/page/home?0.source=alohaHeader
+
+Search for the domain and the search box will tell you which instance you are on, something like NA65 or NA37 or whatever.
+Once you know this information, go back to your SmartyStreets "API Keys" page described in the last section and this time generate a website key.  You must enter the following exactly under the "Domain or IP" field, where XXXX is your Salesforce instance, in this example on the screenshot we use NA37:
+> * *.**XXXX.visual.force.com**
 
