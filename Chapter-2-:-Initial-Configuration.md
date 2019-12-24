@@ -152,3 +152,32 @@ Stop record creation on bad addresses (Autocomplete only) | When using the AutoC
 Use Street 2 with Autocomplete | Adds a field for Street 2 in the AutoComplete function.  For this to work, you also need to select a Street 2 field to populate.
 Use Internal Zip Database (BETA) | When this is selected, following fields will be populated IF they are configured above and are blank prior to the update/insert: City, State, County, Area Codes, County FIPs, Urban Area Code and Urban Area Name.
 Allow Verifications with no Street (BETA) | Will use the SmartyStreets ZipCode Lookup API to verify only City, State and Zip Code fields if the Street is not populated.  Please realize that this will count as a verification the same as any other, even though it has very little information.
+
+> _**Congratulations!  You have now completed all mandatory steps and everything from here on out is optional.  In the next section you will set up the “Verify Address” functionality for Accounts, Contacts, and Leads.**_
+
+### Remote Site Entries
+If you have a brand-new install and you are configuring for the first time, you do not need to look at this section.  However, if you have been installed for a while, you might want to look to make sure you have these remote site settings set up.
+
+In Salesforce, please navigate to Setup  Security  Remote Site Settings (or search for "Remote Site Settings") and add the following remote sites.  You can call them anything you like, but the URLs must be as shown:
+
+1)	For International Verifications add: 
+https://international-street.api.smartystreets.com
+
+2)	For SmartyStreets Autocomplete add: 
+https://us-autocomplete.api.smartystreets.com
+
+3)	For SmartyStreets status in the Setup page add: 
+http://status.smartystreets.com
+
+4)	For (Optional) Google Verifications add – do not do this unless we have turned on Google verifications for you: 
+https://maps.googleapis.com
+
+5)	For (Optional) UPS Verifications add – do not do this unless we have turned on UPS verifications for you: 
+https://onlinetools.ups.com
+
+> ##  Signing Up for BETA
+
+> In order to use new features which we release for early testing from time to time, please send an email to support@toafinish.com with your Org ID, or fill out a request using the Contact Us form included in the app.
+
+> * **Once you are approved for BETA, we will contact you with information whenever a new feature is coming out and needs to be tested.**
+
