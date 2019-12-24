@@ -32,4 +32,4 @@ Once again, for Contacts and Leads, the steps will be similar.
 
 > ![image](https://user-images.githubusercontent.com/6853052/71413241-42afc280-2677-11ea-85b7-6349ff576f91.png)
 
-
+> ![image](https://user-images.githubusercontent.com/6853052/71413271-65da7200-2677-11ea-818f-39c74b49fab5.png)
