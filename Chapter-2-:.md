@@ -11,3 +11,4 @@ Click on the “Configure” link next to the Address Verification package.
 > # Signing Up for a SmartyStreets Account
 
 The first step is to create an account with SmartyStreets.  Setting up this account is free, quick and painless (only the first name, email address, and password are necessary) and you will be presented with a key, which is necessary for the following step.
+> ![image](https://user-images.githubusercontent.com/6853052/71411065-d1b7dd00-266d-11ea-9859-eb709c63e7c3.png)
