@@ -268,4 +268,6 @@ Basically, the Address Verify button will only work if the â€œAddress Verifiedâ€
 
 This trigger unchecks the verified flag whenever the address is updated again.  This is important to do so that the address does not say it is verified, when in fact, changes have been made to it, and the final version has never been verified.
 
+![image](https://user-images.githubusercontent.com/6853052/71415265-e05bbf80-2680-11ea-8786-4103dc6c4eb5.png)
+
 
