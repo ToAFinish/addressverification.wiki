@@ -25,16 +25,9 @@ Several other fields are not required, but recommended to be created for each ad
 Sample Field Name | Field Type | Field Description
 ----------------- | ---------- | -----------------
 Street 2 | Text(128) | Sometimes used to include the second line of the address.  If this is not present, then the second line of the address can be included in the “Street” field.
-Address Status | Formula (Text) | Use the following formula (substituting XXX with the API name of the "address return code" field name): 
-If ( XXX = "Confirmed", IMAGE("/img/msg_icons/confirm16.png", "Confirmed" ,16,16) & " Confirmed", 
-If ( XXX = "Confirmed - By Dropping Secondary Info", IMAGE("/img/msg_icons/warning16.png", "Confirmed - By Dropping Secondary Info" ,16,16) & " Confirmed - By Dropping Secondary Info", 
-If ( XXX = "Confirmed - Missing Secondary Info", IMAGE("/img/msg_icons/warning16.png", "Confirmed - Missing Secondary Info" ,16,16) & " Confirmed - Missing Secondary Info", 
-If ( XXX = "Not Submitted", IMAGE("/img/msg_icons/error16.png", "Not Submitted" ,16,16) & " Not Submitted", 
-If ( XXX = "Not Confirmed", IMAGE("/img/msg_icons/error16.png", "Not Confirmed" ,16,16) & " Not Confirmed", IMAGE("/img/msg_icons/info16.png", "Note Yet Verified" ,16,16) & " Not Yet Verified" ) ) ) ) )
+Address Status | Formula (Text) | Use the following formula (substituting XXX with the API name of the "address return code" field name): If ( XXX = "Confirmed", IMAGE("/img/msg_icons/confirm16.png", "Confirmed" ,16,16) & " Confirmed", If ( XXX = "Confirmed - By Dropping Secondary Info", IMAGE("/img/msg_icons/warning16.png", "Confirmed - By Dropping Secondary Info" ,16,16) & " Confirmed - By Dropping Secondary Info", If ( XXX = "Confirmed - Missing Secondary Info", IMAGE("/img/msg_icons/warning16.png", "Confirmed - Missing Secondary Info" ,16,16) & " Confirmed - Missing SecondaryInfo",If ( XXX = "Not Submitted", IMAGE("/img/msg_icons/error16.png", "Not Submitted" ,16,16) & " Not Submitted",If ( XXX = "Not Confirmed", IMAGE("/img/msg_icons/error16.png", "Not Confirmed" ,16,16) & " Not Confirmed", IMAGE("/img/msg_icons/info16.png", "Note Yet Verified" ,16,16) & " Not Yet Verified" ) ) ) ) )
 Address Barcode	| Text(32) | Shows the barcode returned on verification
-Address Barcode Image |	Formula (Text) | Use the following formula (substituting XXX with the API name of the "address barcode" field name): 
-if ( not ( isblank ( XXX ) ), 
-IMAGE("https://www.barcodesinc.com/generator/image.php?code=" + XXX + "&style=196&type=C128B&width=206&height=50&xres=1&font=3", "Address Barcode" ), "" )
+Address Barcode Image |	Formula (Text) | Use the following formula (substituting XXX with the API name of the "address barcode" field name): if ( not ( isblank ( XXX ) ), IMAGE("https://www.barcodesinc.com/generator/image.php?code=" + XXX + "&style=196&type=C128B&width=206&height=50&xres=1&font=3", "Address Barcode" ), "" )
 Address County | Text(64) | Shows the county name returned on verification
 Address County FIPs Code | Text(32) | Shows the FIPs code for the county returned on verification
 Address Latitude | Number (13, 5) | Used for geocoding the Latitude of the address
@@ -53,23 +46,15 @@ Do Not Verify | Checkbox | Use this field to indicate that you do not want the a
 Footnotes | Long Text Area | Notes on the details of the verification
 RDI | Text(32) | Shows the Residential Delivery Indicator from the Post Office.
 Record Type | Text(1) | Shows the returned accuracy of the verification.
-Record Type Description	| Formula (Text) | If(Record_Type__c = "F", "Firm", 
-If(Record_Type__c = "G", "General Delivery", 
-If(Record_Type__c = "H", "High-Rise", 
-If(Record_Type__c = "P", "P.O. Box", 
-If(Record_Type__c = "R", "Rural Route", 
-If(Record_Type__c = "S", "Street", "" ) ) ) ) ) )
+Record Type Description	| Formula (Text) | If(Record_Type__c = "F", "Firm", If(Record_Type__c = "G", "General Delivery",If(Record_Type__c = "H", "High-Rise", If(Record_Type__c = "P", "P.O. Box", If(Record_Type__c = "R", "RuralRoute", If(Record_Type__c = "S", "Street", "" ) ) ) ) ) )
 Time Zone | Text(48) | Shows the name of the time zone in which the address is located.
 Vacant?	| Checkbox | Shows if the Post Office believes this address to be vacant.
 Clean Street | Text(255) | Used to copy a “clean” version of the street field.  This is used in the feature that tries to auto-update previously verified addresses.
 Verification Used | Picklist | Choices are: SmartyStreets, Google Maps, UPS
 UTC Offset | Number (16,2) | Used to indicate how many hours different from GMT/UTC time
 Current Time | Formula (Text) | For the code for this field, please see code on the next page.  Note that you will need to set up the UTC Offset and the Daylight Savings? fields as described above.
-
 Non-SmartyStreets Data
-
 These fields are populated by sources outside of SmartyStreets and are not guaranteed to be 100% accurate.  If these fields are critical for you, please contact us at support@toafinish.com to discuss sources and how often they are updated.
-
 Island | Text (200) | This is for the name of the Island on which an address is located.  Only the Hawaiian and both sets of Spanish islands are supported. 
 Area Codes | Text(32) | Phone area codes supported in this zip code
 Urban Area Code	| Text (10) | Code for the primary Urban Area for the zip code, sourced from the 2010 Census.  
