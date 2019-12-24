@@ -8,3 +8,13 @@ n this section you will learn to configure the standard objects included with Sa
 To do all of these steps, we need to switch to the “Setup” area inside Salesforce CRM.  
 
 > ![image](https://user-images.githubusercontent.com/6853052/71413010-5149aa00-2676-11ea-98a1-297bd71e58bb.png)
+
+We will display screenshots for the steps for the Account as an example.   The Contact and Lead steps will be similar.
+
+> # Accounts, Contacts & Leads
+
+For standard objects we only have three steps: optionally set up field change tracking for the address fields, optionally add address fields to the layout, and add the button and history to the layouts.
+
+### Turning on Field History
+
+
