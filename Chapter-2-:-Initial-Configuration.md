@@ -44,3 +44,11 @@ Search for the domain and the search box will tell you which instance you are on
 Once you know this information, go back to your SmartyStreets "API Keys" page described in the last section and this time generate a website key.  You must enter the following exactly under the "Domain or IP" field, where XXXX is your Salesforce instance, in this example on the screenshot we use NA37:
 > * *.**XXXX.visual.force.com**
 
+![image](https://user-images.githubusercontent.com/6853052/71411463-5f47fc80-266f-11ea-84fb-18af63395b9c.png)
+
+Once you generate the website key, save this one too in the text file in preparation for the next steps. 
+
+### Entering API Keys
+
+The third step is simple, assuming that you completed the first step, and optionally the second, and you have the API Keys in a text file ready to be used.  Switch back to the configuration page for the Address Verification app in Salesforce.com and simply paste them in the location provided.  Then press the Save All Settings button at the bottom of the page, and you are done.
+
