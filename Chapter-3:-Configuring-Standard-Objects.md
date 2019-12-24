@@ -30,4 +30,6 @@ For standard objects we only have three steps: optionally set up field change tr
 
 Once again, for Contacts and Leads, the steps will be similar.
 
+> ![image](https://user-images.githubusercontent.com/6853052/71413241-42afc280-2677-11ea-85b7-6349ff576f91.png)
+
 
