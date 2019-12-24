@@ -133,7 +133,7 @@ Administrative Area | Text (255) | The most common administrative division withi
 Geocode Precision | Text (255) | How precise is the geocoding of the address?  From best to worst: ,DeliveryPoint — rooftop level,Premise — property or building level,Thoroughfare — street level,Locality — city or town level
 AdministrativeArea — state or province level,None — unknown address
 Organization | Text (255) | The name of the recipient, firm, or company at this address
-Premise	Text (64) | Alphanumeric code pertaining to an individual location
+Premise	| Text (64) | Alphanumeric code pertaining to an individual location
 Premise Extra | Text (64) | Extra information about the premise that is not necessarily authoritative but might still be useful
 Sub Building Number | Text (64)	| The alphanumeric component of the sub_building
 Sub Building Type | Text (64) | The leading sub-building type of the sub_building
@@ -143,4 +143,8 @@ Thoroughfare Name | Text (255) | The name component of the thoroughfare
 ### Creating Custom Address Records
 
 Every custom address to be verified must first be set up in the configuration page.  Once in the setup page, click the “Manage Addresses” tab and then click the “New Address” button.  
+
+> ![image](https://user-images.githubusercontent.com/6853052/71414610-bfde3600-267d-11ea-90f9-71b0aec33925.png)
+
+> Enter a name for the new address, which begins with the object name.  Next, select the object, make the address Active, and then fill in at least the Required Fields and press the “Save” button.  This will add the current address as a valid address to verify in your org.
 
