@@ -38,3 +38,8 @@ Once again, for Contacts and Leads, the steps will be similar.
 > ![image](https://user-images.githubusercontent.com/6853052/71413271-65da7200-2677-11ea-818f-39c74b49fab5.png)
 
 After bringing in as many fields as desired, the most important and only required step is to bring in the **Verify Addresses** button as shown below.
+
+> ![image](https://user-images.githubusercontent.com/6853052/71413329-b5b93900-2677-11ea-9e52-afb7175198b5.png
+
+> You may also want to drag down the **Account History** related list, so that you can see the field changes.
+
