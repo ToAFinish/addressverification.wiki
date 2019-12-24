@@ -170,6 +170,8 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 
 2) In a new tab, go to our GitHub repository, in the Lightning folder, and open the "custom_apex_controller" entry.  Paste the code (not the line numbers) into the box in Salesforce.  You will need to replace all of the references to the custom Office__c object with the object and field names of your custom object.  Once this is done, Save.  If it saves, then you are most likely safe to continue.
 
+> ![image](https://user-images.githubusercontent.com/6853052/71414823-c4571e80-267e-11ea-88c0-100434e4f854.png)
+
 3) Now open the Developer Console
 
 4) **Click File -> New -> Lightning Component**
