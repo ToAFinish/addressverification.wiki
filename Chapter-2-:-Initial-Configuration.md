@@ -95,7 +95,6 @@ Zip Code | Required
 Verified | Required. Checkbox field that will be checked when an address is verified.  This is used to ensure that it is not verified again if a verification process is run against the record.
 Last Verified | Required. Date/Time field that keeps track of the last time the address was verified.  (Even if it is no longer verified.)
 
->.
 Option | Notes about the field
 ------ | ---------------------
 Return Code | Required. This field will be populated with the result of the verification once it is attempted.  Values will be one of these: Confirmed, Not Confirmed, Confirmed - By Dropping Secondary Info, Confirmed - Missing Secondary Info, or Not Submitted.
