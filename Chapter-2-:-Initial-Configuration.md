@@ -52,3 +52,4 @@ Once you generate the website key, save this one too in the text file in prepara
 
 The third step is simple, assuming that you completed the first step, and optionally the second, and you have the API Keys in a text file ready to be used.  Switch back to the configuration page for the Address Verification app in Salesforce.com and simply paste them in the location provided.  Then press the Save All Settings button at the bottom of the page, and you are done.
 
+> ![image](https://user-images.githubusercontent.com/6853052/71411515-96b6a900-266f-11ea-9f11-90df00ebaf79.png)
