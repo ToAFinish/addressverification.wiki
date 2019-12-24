@@ -6,3 +6,8 @@ he initial steps in the configuration are completed by clicking the “Configure
 > Setup -> App -> Packaging ->Installed Packages -> Address Verification ->  Configure
 Click on the “Configure” link next to the Address Verification package.
 
+> # ![image](https://user-images.githubusercontent.com/6853052/71410983-7d146200-266d-11ea-86ef-b548c16f1073.png)
+
+> # Signing Up for a SmartyStreets Account
+
+The first step is to create an account with SmartyStreets.  Setting up this account is free, quick and painless (only the first name, email address, and password are necessary) and you will be presented with a key, which is necessary for the following step.
