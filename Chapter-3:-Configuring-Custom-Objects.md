@@ -197,3 +197,4 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 
 > *  * Note: if the "Salesforce Mobile and Lightning Experience Actions" section is closed, you might need to open it for updates.
 
+> ![image](https://user-images.githubusercontent.com/6853052/71414912-2c0d6980-267f-11ea-8519-57e1406901e8.png)
