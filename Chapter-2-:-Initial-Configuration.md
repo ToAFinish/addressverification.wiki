@@ -61,3 +61,15 @@ You may press the **Verify Settings** button after saving, to ensure the authent
 You can turn ON or OFF international verifications here as well.  Please realize that if you turn it on, then any time you have an international address, it will try to verify it like a US one, but using the International API from SmartyStreets.  
 In order for it to work, you need to purchase an International Plan from SmartyStreets and have them turn it on.  However, even if you haven’t turned it on with SmartyStreets, the app will attempt to verify the address, so in order to not see errors, you want to make sure SmartyStreets is set up for International verifications before turning it on.
 Note, that we also have the ability to add an additional set of Authorization Credentials that will be used exclusively for International Verifications.  This is helpful so that if you purchase your SmartyStreets plan through us, you can have a separate plan for International verifications.  (SmartyStreets does not allow the resale of their International Plans.) 
+
+> # Optional Settings
+On the Setup Page’s Welcome tab, you can also change these optional settings.
+
+fixed name for USA verifications | By default when you verify an address in the United States, the Country field is ignored.  If you want to automatically populate something in this field, set this field to USA, or US or United States in order for it to function correctly.
+-------------------------------- | -----------------------------------------------------------------------------------
+default autocomplete country name | The autocomplete function works only for addresses in the United States, so this setting should be left at USA or similar in order for it to work.  If you put a different country here, it will restriction the autocomplete function from working currently.  (For now.)
+only use states in these countries (use for country/state picklists only) | When using Country/State picklists, Salesforce enforces the list of States that you set up.  So, if SmartyStreets returns a value for a Region/State that is slightly different from what is configured, then Salesforce will reject the update.  It is recommended that you populate this field so that only the countries you list will use States.  
+Note: use ISO 2-character country codes (can be found online.)  Include the US.  For example, if you are maintaining lists of States/Regions in the United Kingdom, France and Spain, you would enter: US, GB, FR, ES in this field.
+auto-fill country | If you are using international verifications, you will notice that the countries come back with the standardized 2-character ISO abbreviation.  With this option checked, the country designations returned by SmartyStreets will be converted to their full Country names when they are verified.  For example, CA would become Canada, and BA would become Bosnia and Herzegovina.
+
+Note that this will only work on new verifications; it will not clean up your existing data unless you re-verify it.
