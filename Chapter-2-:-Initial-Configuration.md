@@ -158,7 +158,7 @@ Allow Verifications with no Street (BETA) | Will use the SmartyStreets ZipCode L
 ### Remote Site Entries
 If you have a brand-new install and you are configuring for the first time, you do not need to look at this section.  However, if you have been installed for a while, you might want to look to make sure you have these remote site settings set up.
 
-In Salesforce, please navigate to **Setup -> Security -> Remote Site Settings **(or search for "Remote Site Settings") and add the following remote sites.  You can call them anything you like, but the URLs must be as shown:
+In Salesforce, please navigate to **Setup -> Security -> Remote Site Settings** (or search for "Remote Site Settings") and add the following remote sites.  You can call them anything you like, but the URLs must be as shown:
 
 1)	For International Verifications add: 
 https://international-street.api.smartystreets.com
