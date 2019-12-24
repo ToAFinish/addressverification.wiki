@@ -205,4 +205,6 @@ All of the JavaScript code referenced in the pages below can be found in the "li
 
 A custom button must be created on the object to launch the address verification, and then added to the layout.
 
+![image](https://user-images.githubusercontent.com/6853052/71414961-6f67d800-267f-11ea-81ce-b705a100875e.png)
+
 
