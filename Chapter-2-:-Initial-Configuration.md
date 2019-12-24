@@ -17,3 +17,4 @@ This will take you to www.smartystreets.com/pricing and you can then click on th
 > *  _**We recommend starting with the free plan and then either purchasing a plan through us in order to get a discount on the app, or purchasing a plan through SmartyStreets.**_
 
 ![image](https://user-images.githubusercontent.com/6853052/71411137-2eb39300-266e-11ea-9e0a-7a4183fef039.png)
+
