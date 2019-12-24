@@ -122,3 +122,25 @@ IF(ISBLANK(HOUROFFSET), "",
 )
 ```
 
+### Creating International Fields
+
+If you are going to be verifying international addresses, there are a few fields you should create if you want to have helpful data.
+
+Sample Field Name | Field Type | Field Description
+----------------- | ---------- | -----------------
+Address Precision | Text (255) | How precise is the address?  From best to worst: ,DeliveryPoint — rooftop level,Premise ,property or building level,Thoroughfare — street level,Locality — city or town level,AdministrativeArea — state or province level,None — unknown address
+Administrative Area | Text (255) | The most common administrative division within a country (e.g. Region)
+Geocode Precision | Text (255) | How precise is the geocoding of the address?  From best to worst: ,DeliveryPoint — rooftop level,Premise — property or building level,Thoroughfare — street level,Locality — city or town level
+AdministrativeArea — state or province level,None — unknown address
+Organization | Text (255) | The name of the recipient, firm, or company at this address
+Premise	Text (64) | Alphanumeric code pertaining to an individual location
+Premise Extra | Text (64) | Extra information about the premise that is not necessarily authoritative but might still be useful
+Sub Building Number | Text (64)	| The alphanumeric component of the sub_building
+Sub Building Type | Text (64) | The leading sub-building type of the sub_building
+Super Administrative Area | Text (255) | The largest administrative division within a country
+Thoroughfare Name | Text (255) | The name component of the thoroughfare
+
+### Creating Custom Address Records
+
+Every custom address to be verified must first be set up in the configuration page.  Once in the setup page, click the “Manage Addresses” tab and then click the “New Address” button.  
+
