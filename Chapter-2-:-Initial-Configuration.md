@@ -53,3 +53,11 @@ Once you generate the website key, save this one too in the text file in prepara
 The third step is simple, assuming that you completed the first step, and optionally the second, and you have the API Keys in a text file ready to be used.  Switch back to the configuration page for the Address Verification app in Salesforce.com and simply paste them in the location provided.  Then press the Save All Settings button at the bottom of the page, and you are done.
 
 > ![image](https://user-images.githubusercontent.com/6853052/71411515-96b6a900-266f-11ea-9f11-90df00ebaf79.png)
+
+You may press the **Verify Settings** button after saving, to ensure the authentication codes work, but keep in mind that this will use up one of your address verifications for the month.
+
+### International Verification Options
+
+You can turn ON or OFF international verifications here as well.  Please realize that if you turn it on, then any time you have an international address, it will try to verify it like a US one, but using the International API from SmartyStreets.  
+In order for it to work, you need to purchase an International Plan from SmartyStreets and have them turn it on.  However, even if you haven’t turned it on with SmartyStreets, the app will attempt to verify the address, so in order to not see errors, you want to make sure SmartyStreets is set up for International verifications before turning it on.
+Note, that we also have the ability to add an additional set of Authorization Credentials that will be used exclusively for International Verifications.  This is helpful so that if you purchase your SmartyStreets plan through us, you can have a separate plan for International verifications.  (SmartyStreets does not allow the resale of their International Plans.) 
