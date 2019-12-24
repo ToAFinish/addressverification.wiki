@@ -12,4 +12,27 @@ Don’t Miss This! |
 Sample Code |
 Danger! |
 
+> To succeed in the installation process, you will need to pay close attention to all of the information contained in this manual.  We recommend reading through this first chapter before you begin, and then reading through each section as you work on it.
+
+The Icon Key to the left shows the icons you will be seeing as you go through this manual.  The more advanced readers can skip some of the details as indicated by the appropriate icon.
+
+This manual is a work in progress, so please do take notes and let us know if you run into any issues with the text or if you believe there is a better way to accomplish the tasks we describe.
+
+Most of the configuration, and all of the advanced material, has been moved to an online repository.  You can find it using the link below:
+
+GitHub.com Address Verification Repository |
+------------------------------------------ |
+https://github.com/ToAFinish/addressverification |
+
+> # Introducing To A Finish
+
+To A Finish™ is a concept company that initially grew out of a desire to improve the Salesforce CRM consulting industry, and eventually moved mostly to creating business apps for Salesforce. Too often we have found the priorities of consulting companies as well as app-makers skewed towards speed and profitability, rather than excellence and long-term success. This is not a blanket statement about all consulting and app companies, rather a general statement of the industry at large.
+
+We believe there is a different way of consulting that will bring ultimate success to any CRM venture. The biggest difference is time. We give special attention to steps that are often rushed or even overlooked entirely in a typical project. Things like in-depth analysis, getting to really know a business, documentation and end-user involvement in the process help us set up a project for success. Ultimately, we must spend the time to do the work until it is absolutely complete; To A Finish™.
+
+We are not guaranteeing our clients will never see a bug or have to rethink initial strategies. Reworking is actually part of the process of achieving success. What we are saying is that our strategies and focus will minimize unforeseen problems and achieve for us an ultimately successful project completion. We put our name on our work and stake our reputation on quality service.
+
+> * Test us. Allow us to show you the difference of doing work To A Finish™.
+You can find more about To A Finish at www.toafinish.com
+
 
