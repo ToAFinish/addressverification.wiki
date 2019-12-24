@@ -148,3 +148,47 @@ Every custom address to be verified must first be set up in the configuration pa
 
 > Enter a name for the new address, which begins with the object name.  Next, select the object, make the address Active, and then fill in at least the Required Fields and press the “Save” button.  This will add the current address as a valid address to verify in your org.
 
+![image](https://user-images.githubusercontent.com/6853052/71414659-ed2ae400-267d-11ea-8b24-c66ffb8f2620.png)
+
+> * **Note: If you want to add an address from an object that does not show up in the Object dropdown, you will need to first add this object using the Add Supported Object button on the prior page.**
+
+> # Lightning Setup
+
+### Creating the Custom “Verify” Button
+
+Please note that the following section will be very technical and perhaps difficult to follow if you do not yet have experience in Salesforce development.  We provide code samples, but they must be tweaked and modified to fit your own custom object.  
+
+GitHub.com Address Verification Sample Code Repository | 
+------------------------------------------------------ | 
+https://github.com/ToAFinish/addressverification | 
+
+All of the JavaScript code referenced in the pages below can be found in the "lightning" folder in our GitHub repository:
+
+1) Go to Setup -> Custom Code -> Apex Classes and press the "New" button.
+
+> *	* Note: this must be done in a sandbox or dev org
+
+2) In a new tab, go to our GitHub repository, in the Lightning folder, and open the "custom_apex_controller" entry.  Paste the code (not the line numbers) into the box in Salesforce.  You will need to replace all of the references to the custom Office__c object with the object and field names of your custom object.  Once this is done, Save.  If it saves, then you are most likely safe to continue.
+
+3) Now open the Developer Console
+
+4) **Click File -> New -> Lightning Component**
+
+5) Give the component a name and optional description.  Click Submit.
+
+6) Replace the default text in the new component with the code in the "custom_lightning_component" entry in our GitHub repository. 
+7) Now click on the Controller item to create a new controller for this bundle.
+
+8) Replace the default text in the new controller with the code in the "custom_lightning_controller" entry in the Lightning folder in our GitHub repository.  Again, updating the areas referencing the sample Office__c custom object with your own custom object and fields.
+
+> *  * Note: To ensure that you have located all areas in the code that need attention, do a search for "__c", which indicates a custom object or field.  Replace the name of the field in the code with the name in your custom object.
+
+9) **Go back to Setup -> Object Manager -> Creates -> Custom Object  .**
+
+10) Scroll down to the "Buttons, Links, and Actions" section and click on the "New Action" button.
+
+11) Select "Lightning Component" as the Action Type, and then select the component that you just created.  Give it a name like "Verify Address" and save.
+
+12) Now edit the Page Layout for your custom object.  If you have multiple layouts, you will need to do this several times.  Go to the " Salesforce Mobile and Lightning Experience Actions " menu at the top and find the Action you just created.  Drag it down into the "Salesforce 1 and Lightning Actions" section.
+
+> *  * Note: if the "Salesforce Mobile and Lightning Experience Actions" section is closed, you might need to open it for updates.
