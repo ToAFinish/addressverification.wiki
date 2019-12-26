@@ -144,6 +144,9 @@ https://github.com/ToAFinish/addressverification |
 
 If you have a custom address outside of the Lead, Account and Contact objects and want automated address verification, you will need to either create a custom trigger, which is explained in the section prior, or an easier solution is to build out a process to handle the verification.
 
-1)	**Go to Setup -> Process Automation -> Process Builder** and press the New button.
-2)	 Call the process what you will and then select **“a record changes”** under the The Process Starts When dropdown, and press the Save button.
-3)	Now click on the **“Add Object”** area and select your custom object under the Object field, and then select “when a record is created or edited” under the Start the process selection.  Click Save.
+1)	**Go to Setup -> Process Automation -> Process Builder** and press the **New** button.
+2)	 Call the process what you will and then select **“a record changes”** under the The **Process Starts When dropdown**, and press the **Save** button.
+3)	Now click on the **“Add Object”** area and select your custom object under the Object field, and then select “when a record is created or edited” under the **Start the process** selection.  Click **Save**.
+
+> 
+![image](https://user-images.githubusercontent.com/6853052/71464160-a6083480-27de-11ea-9a82-8325e1b764ec.png)
