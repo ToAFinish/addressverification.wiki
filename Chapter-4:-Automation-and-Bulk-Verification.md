@@ -21,3 +21,4 @@ You can set up a button to verify multiple addresses at one time from a standard
 
 #### The button will now be available from any Lead list view. You can select as many records as you want, up to 100 and then press the Verify Selected Addresses.  
 
+> ![image](https://user-images.githubusercontent.com/6853052/71462697-21b3b280-27da-11ea-8f33-cee2da8b3028.png)
