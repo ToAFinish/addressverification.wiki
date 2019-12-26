@@ -168,3 +168,8 @@ Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 > #####	1 AND 2 AND ((3 AND 4) OR 5)
 
 >  ![image](https://user-images.githubusercontent.com/6853052/71464480-7e659c00-27df-11ea-9336-31921fc94ad3.png)
+
+ 
+7)	Now click the **Add Action** link under the “IMMEDIATE ACTIONS” area.  In the popup, select “Apex” as the **Action Type**, then give it a name, and select “smartystreets__AddressUpdateService” under the **Apex Class**.  
+
+8)	Now, in the “Apex Variables” area, click the **Add Row** link.  In the new row, select “recIdList” for the **Field**, “Reference” for the **Type**, and drill into the **Value** field and select the **Record Id** for your custom object.   
