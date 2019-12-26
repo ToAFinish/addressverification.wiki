@@ -188,9 +188,31 @@ If you do not want to have addresses verified via triggers or processes as shown
 1)	Go to Setup -> Packaging -> Installed -> Packages and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
 
 2)	Click on the **AUTOMATION** tab and scroll down to the “Daily Scheduled Job” section.  Here is where you can turn on this job.  Most of it is self-explanatory, but a couple notes:
-> 
-**a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.
-**b.**	You are able to also have an email sent to the current user when the job completes, IF it validated any addresses.  
-
+> **a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.                                                                                                                     
+**b.**	You are able to also have an email sent to the current user when the job completes, IF it validated any addresses.                                                                                      
+                                                               
 > ![image](https://user-images.githubusercontent.com/6853052/71464762-90940a00-27e0-11ea-965d-0aa54baa295e.png)
 
+3)	Press the **Save Settings** button to schedule the job.  You can always press the **Delete Schedule Job** if you want it to stop.  You are done!
+
+4)	If you prefer to run the job one time, you can press the **Run This Job** Now button.
+
+ 
+### Turning Off All Triggers
+
+You can turn off the Account, Contact and Lead triggers installed with our app.  This is useful mostly for troubleshooting or before doing large data processing jobs where you want as little overhead as possible.  
+If you turn off these triggers permanently, you will probably want to re-create the following automation in the process builder, which is able to do both of these functions:
+1)	Monitor address fields and whenever one of them is changed, uncheck (turn off) the appropriate “Address Verified” checkbox for the particular address, update the Address Return Code to “Changed” and perhaps also update the address footnotes.  This will indicate that the address needs to be re-verified.
+2)	Set up desired records to automatically verify if criteria like address field population, and “Address Verified” field being false.  See Custom Object Process Verifications in Chapter 4, for a description of how to set this up.
+
+### Logging Verification Results
+
+You are able to store logs of the verifications you have performed.  Please note that turning on this option might result in a lot of records being created in the Verification Logs object included with the app.  
+
+To see these logs, you first have to make sure that you have access to the object and all of the fields in the object.  Once you do, you also need to make sure that the tab is not hidden for your profile.  You will need to talk to your Salesforce administrator for both of those things.  If you don’t have an administrator, please reach out to us at support@toafinish.com and we can do it for you if you can provide us remote access.
+
+### Advanced Options
+
+Please explore our GitHub.com repository for ways that you can automate some of the address verification features within Salesforce.com.   We may also have code that is not included in the public repository yet, so let us know if have any specific requirements and can’t find what you need.  We cannot support this code for free, but please use it and contact us if you need technical assistance.
+
+> https://github.com/ToAFinish/addressverification
