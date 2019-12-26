@@ -18,12 +18,15 @@ n this section you will learn to configure the autocomplete feature in your Sale
 a.	Also, the Country field, as well as the required fields must be populated on the address record.  Note that only US addresses are supported at this time, but the Country field must still be available in order for it to work.
 b.	You can turn on the Street 2 field by populating this field and also turning on the “Use Street 2 with Autocomplete” feature at the bottom of the address configuration.  
 c.	You can enforce a correct address by removing the “Use as Is” button when saving, by turning on the “Stop record creation on bad addresses (Autocomplete only)” feature also towards the bottom of the address configuration.
+
 Once these steps are done, you are ready to continue, depending on if you are on Classic or Lighting.
-Lightning Experience Configuration
+
+> # Lightning Experience Configuration
 
 1)	In Lightning, go to Setup -> Object Manager and then go to the object where you want to set Autocomplete up.  
 2)	Select "Buttons Links and Actions" and edit either the standard "New" or "Edit" actions, depending on if you want to set it up for Inserts or Edits, or both.
 3)	From the override section, update the "Lightning Experience Override" item and select "smartystreets:AutoCompleteNew" if you are doing the "New" action, or "smartystreets:AutoCompleteEdit" if you are doing the "Edit" action.
+
 4)	Now, wait 10 seconds, and then go back to Salesforce, to the tab of the object where you set it up, and click the "New" button (or go to an existing record and press the "Edit" button).  You might have to refresh the page, and do it a couple times, because sometimes Lightning takes a bit to refresh the options.  But once you press the button, and scroll down to the address section, you will notice it looks a bit different.  And when you start typing into the Street, you will see a dropdown.
 
 > # Classic Configuration
@@ -102,7 +105,9 @@ This step will allow you to use the autocomplete edit page with existing records
 21) Now go to a record of the type you just updated the layout for (e.g. Leads) and you will see the custom "Edit" button. Test and make sure it takes you to the new page.
 
 After testing as the System Administrator, now deploy to users.
+
 22) We need to give everybody access to this new Edit page that was created.  **Go to Setup -> Custom Code  -> VisualForce Pages**.  
+
 23) Find a page with a name starting with "AV" and then named with the object name followed by the record type name, or "Standard" if no record types exist.  For example, for Leads, it would be "AV Lead Standard".  Click the "Security" link next to this page.
 > * Note: _**You might want to sort the list of VisualForce pages by the Last Modified Date so that the latest page created will be at the top**_ .
 24) Move over as many profiles as you want from the "Available Profiles" to the "Enabled Profiles".  If you only want some of your users to use the new edit page with auto-complete, then don't put their profile into the "Enabled Profiles".  Save when done.
@@ -112,7 +117,7 @@ After testing as the System Administrator, now deploy to users.
 > * **Please note that autocomplete is not currently available for custom objects in Classic (it works in Lightning).  However, we would be happy to work with you to create custom autocomplete pages for your own object, or integrate with other page solutions you might be using.  We have some starter code that could help you.**  
 
  
-> #Autocomplete in a Flow
+> # Autocomplete in a Flow
 
 Newly released is the ability to verify one or more addresses in a step of a Flow.  Either verifying an existing record, or verifying an address independently of any existing records.
 
