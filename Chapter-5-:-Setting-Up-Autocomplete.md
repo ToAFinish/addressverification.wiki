@@ -32,7 +32,7 @@ Once these steps are done, you are ready to continue, depending on if you are on
 > # Classic Configuration
 
 ### Important Note for Using Custom Edit Pages
-
+
 Please note that once you start using custom edit pages you are entering a realm where you will have more administration than is typically needed in a Salesforce environment.  Usually if you want to make a change to the layout like add or remove a field, you just have to click the "Edit Layout" link and make the change.  However, once you have implemented this, you will have two additional steps:
 1.	You will need to re-create the edit page by clicking on the "Create Edit Page" link (you might need to add this link to your layout first).  This is shown in steps 7-11 below.
 2.	You will need to give users access to this page again by updating the security for it.  This is shown in steps 12-14 below.
