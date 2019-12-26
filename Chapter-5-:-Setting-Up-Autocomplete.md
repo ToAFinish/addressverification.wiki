@@ -56,3 +56,62 @@ d) Content Source = "OnClick JavaScript"
 
 
 You have now created the link and you can add it to the Lead Layout so that you can use it.  Just one quick question, though...
+
+> ![image](https://user-images.githubusercontent.com/6853052/71465501-d520a500-27e2-11ea-9eb0-676e638c18ec.png)
+
+Does the object you are wanting to set up (e.g. Leads) use Record Types?  In order to check: go to **Setup -> Object Manager -> Leads -> Record Types**, do you see any record types listed?  If so, you will need to comment line #7 and uncomment line #9.  **Save**.
+7) **Go to Setup -> Object Manager -> Leads -> Page Layouts**
+
+8) IF you have more than one layout, you need to know which of the layouts are being used.  Click on the "Page Layout Assignments" and make a note of which page layouts are used.  For each one, you will need to do **steps 9-14**.
+
+9) Click "Edit" next to the Page Layout you want to modify
+
+10) Scroll down to the "Custom Links" section and click on the "Custom Links" list in the top toolkit.  Drag down the "Create Edit Page" link into the "Custom Links" section.  Save the Layout.
+
+11) Now go to a record of the type you just updated the layout for (e.g. Leads) and you will see the "Create Edit Page" link.  Click this link to create the edit page.  You will see it open up.  You can Save or click "Cancel" if you wish.
+
+### Enabling the New Custom "Edit" Page for New Records
+
+Now we need to do two steps in order to use the new page we created:
+12) First, to enable the new custom New page on record edits or inserts, please do the following.  **Go to Setup -> Object Manager -> Leads -> "Buttons**, Links and Actions" and click the Edit link on the "New" label.
+
+13) Select the **AV Lead Override (New/Edit) page** and Save.  Now, when you add a new Lead, the custom Edit page should display (if you have access to it through your profile).
+
+> * Note: _**You can use this as well with the Edit page overwrite, but if you do so, inline editing will no longer work.  See the next sub-section for how to use the new custom Edit page with existing records**_.
+
+
+### Enabling the New Custom “Edit” Page with Existing Records
+
+This step will allow you to use the autocomplete edit page with existing records.  Note that you can use the previous section to overwrite the “Edit” page, if you want, but doing that will remove the Inline Editing function that many users find useful in Salesforce.  By creating a custom Edit button as explained in this section, you can maintain inline editing, while overwriting the main Edit page.
+
+14) Now we must create a button for our custom edit page.  We will assume in these instructions that we are creating it for Leads, but the instructions can be carried out also for Contacts or Accounts, by tweaking them slightly. 
+15) Go back to Salesforce and go to **Setup -> Object Manager -> Leads -> "Buttons, Links and Actions"** and click on the "New Button or Link" button.
+
+16) In the create button page, select the following:
+> **a)** Label = " Edit (Autocomplete)" (you can change this if you wish)                                                                                                           
+**b)** Display Type = "Detail Page Button"                                                                                                                      
+**c)** Behavior = "Display in existing window without sidebar or header"                                                                                                           
+**d)** Content Source = "Visualforce Page"                                                                                                             
+**e)** Content = “AV Lead Override (New/Edit)”                                                                                              
+                                                                                                                            
+17) **Go back to Setup -> Object Manager-> Leads -> Page Layouts**
+
+18) IF you have more than one layout, you need to know which of the layouts are being used.  Click on the "Page Layout Assignments" and make a note of which page layouts are used.  For each one, you will need to do steps 19-21.
+19) Click "Edit" next to the Page Layout you want to modify
+20) Scroll to the "Buttons" section and click on the "Buttons" list in the top toolkit.  Drag down the "Edit" button into the "Custom Buttons" section.  You may want to remove the standard “Edit” button as well.  Save the Layout.
+21) Now go to a record of the type you just updated the layout for (e.g. Leads) and you will see the custom "Edit" button. Test and make sure it takes you to the new page.
+
+After testing as the System Administrator, now deploy to users.
+22) We need to give everybody access to this new Edit page that was created.  **Go to Setup -> Custom Code  -> VisualForce Pages**.  
+23) Find a page with a name starting with "AV" and then named with the object name followed by the record type name, or "Standard" if no record types exist.  For example, for Leads, it would be "AV Lead Standard".  Click the "Security" link next to this page.
+> * Note: _**You might want to sort the list of VisualForce pages by the Last Modified Date so that the latest page created will be at the top**_ .
+24) Move over as many profiles as you want from the "Available Profiles" to the "Enabled Profiles".  If you only want some of your users to use the new edit page with auto-complete, then don't put their profile into the "Enabled Profiles".  Save when done.
+
+**You will need to do the same steps 2-16 for the Account and Contact objects.**
+
+> * **Please note that autocomplete is not currently available for custom objects in Classic (it works in Lightning).  However, we would be happy to work with you to create custom autocomplete pages for your own object, or integrate with other page solutions you might be using.  We have some starter code that could help you.**  
+
+ 
+> #Autocomplete in a Flow
+
+Newly released is the ability to verify one or more addresses in a step of a Flow.  Either verifying an existing record, or verifying an address independently of any existing records.
