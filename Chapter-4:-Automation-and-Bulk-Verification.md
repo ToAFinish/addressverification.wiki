@@ -26,3 +26,8 @@ You can set up a button to verify multiple addresses at one time from a standard
 > * Please note several things when verifying multiple addresses at once:
 1)	You will use up a SmartyStreets.com Address Lookup for every address.  So, even though you verify 100 at a time, you are still charged for 100.
 2)	If addresses are very long, sometimes Salesforce.com (not SmartyStreets) will choke on multiple verifications at once, and will show you an error.  If that happens, please try selecting less addresses and trying again.
+
+### List Verification for Custom Objects
+
+A button can also be added for multiple-record address validation for custom objects.  Please follow these steps and you should be able to add the button fairly easily.
+First, create a simple Visualforce page by going to Setup  App Setup  Develop  Visualforce pages, and press the “New” button.  Then, paste the code below into the page area:
