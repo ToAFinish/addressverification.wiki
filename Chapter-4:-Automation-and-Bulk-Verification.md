@@ -173,3 +173,21 @@ Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 7)	Now click the **Add Action** link under the “IMMEDIATE ACTIONS” area.  In the popup, select “Apex” as the **Action Type**, then give it a name, and select “smartystreets__AddressUpdateService” under the **Apex Class**.  
 
 8)	Now, in the “Apex Variables” area, click the **Add Row** link.  In the new row, select “recIdList” for the **Field**, “Reference” for the **Type**, and drill into the **Value** field and select the **Record Id** for your custom object.   
+
+> ![image](https://user-images.githubusercontent.com/6853052/71464586-f59b3000-27df-11ea-931f-232d44b97a77.png)
+
+ 
+9)	Now press the Activate button at the top of the page and you are ready to start testing.  This process should validate the record in your custom object whenever you create or update a record that hasn’t been already verified.
+
+> *	**Please note that this same technique can be used to verify the standard objects (Leads, Contacts, Accounts) and could potentially also be used with different filters to meet specific business requirements – for example, if you want to verify an address only under certain conditions.  Use the above steps as a guideline for how to set it up, but you are free to change it up to fit your process**
+
+### Daily Scheduled Verification Job
+
+If you do not want to have addresses verified via triggers or processes as shown in the sections above, you can also schedule a daily job that will verify all addresses that need it.  
+
+1)	Go to Setup -> Packaging -> Installed -> Packages and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
+
+2)	Click on the **AUTOMATION** tab and scroll down to the “Daily Scheduled Job” section.  Here is where you can turn on this job.  Most of it is self-explanatory, but a couple notes:
+> 
+**a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.
+**b.**	You are able to also have an email sent to the current user when the job completes, IF it validated any addresses.  
