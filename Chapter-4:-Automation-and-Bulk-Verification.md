@@ -30,4 +30,17 @@ You can set up a button to verify multiple addresses at one time from a standard
 ### List Verification for Custom Objects
 
 A button can also be added for multiple-record address validation for custom objects.  Please follow these steps and you should be able to add the button fairly easily.
-First, create a simple Visualforce page by going to Setup  App Setup  Develop  Visualforce pages, and press the “New” button.  Then, paste the code below into the page area:
+
+First, create a simple Visualforce page by going to **Setup->App Setup->Develop->Visualforce pages**, and press the “New” button.  Then, paste the code below into the page area:
+
+```javascript
+<apex:page 
+	standardController="Object_Name __c" 
+extensions="smartystreets.VerifySelectedAddressesExt"
+	recordSetVar="leads" 
+	sidebar="false" 
+	showHeader="false">
+    	<smartystreets:VerifyAddressesList 
+    		Controller="{!setCon}" />
+</apex:page>
+```
