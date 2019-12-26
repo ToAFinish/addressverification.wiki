@@ -47,7 +47,7 @@ extensions="smartystreets.VerifySelectedAddressesExt"
 
 > Replace the highlighted **“Object_Name__c”** with the API name of the custom or standard object.  
 
-> * • Note: _Make sure to select the " Available for Lightning Experience, Lightning Communities, and the mobile app” option when creating the page, as this will allow it to appear in Lightning as well as Classic_.
+> * Note: _Make sure to select the " Available for Lightning Experience, Lightning Communities, and the mobile app” option when creating the page, as this will allow it to appear in Lightning as well as Classic_.
 
 Next, go to the object you want to verify, and find the “Buttons, Links and Actions” section and then create a new button.  Set it as a “List Button” with the “Display Checkboxes (for Multi-Record Selection)” option ON, and have the behavior “Display in Existing Window without sidebar or header.”  Under the Content Source, select “Visualforce Page” and then select the page you created in the steps above.
 
@@ -55,3 +55,14 @@ Now, you will need to add this button to the search layout as shown at the begin
 
 
 A word about JavaScript buttons.  We still provide the code for JavaScript buttons in our repository.  These can be used in Classic Salesforce, but are no longer recommended by Salesforce.  If you are currently using Classic, it is OK to stay with them as they provide a somewhat faster experience, but our recommendation is to move to either a Lightning Component or a Visualforce page as described above.
+
+> # Automated Verification Options
+
+Depending on the amount of records in Salesforce, and the ongoing process of ingesting new records into the org, many companies need an automated solution that will do the work for them in the background.  Address Verification provides several options.
+
+### Standard Object Trigger Verifications
+
+You can turn on automatic verifications via Trigger for the Lead, Account and Contact objects in Salesforce.  This will automatically verify any addresses configured on these objects whenever they are imported or updated.  This feature is easy to turn on:
+
+1)	Go to Setup  App  Packaging  Installed Packages  and click on the Address Verification app.  Once there, you can click the **“Configure”** button.
+2)	In the Setup page, click the AUTOMATION tab, then select one or more of the “Automatically Verify” fields and press the **“Save Settings”** button.  You can select Accounts, Contacts or Leads.
