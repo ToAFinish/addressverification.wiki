@@ -12,3 +12,4 @@ If the amount of records you need to clean up is not huge, you might be able to 
 You can set up a button to verify multiple addresses at one time from a standard Salesforce.com list.  We will step through how to do it for Leads, but the process is very similar for Accounts and Contacts, and even custom objects.
 ###  **Go to Setup->Object Manager->Leads->Search Layouts and click Edit** 
 
+> ![image](https://user-images.githubusercontent.com/6853052/71462450-4a877800-27d9-11ea-8f3b-6a1f5df84fc9.png)
