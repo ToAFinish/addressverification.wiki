@@ -86,3 +86,64 @@ We are introducing a new feature which allows you to immediately verify addresse
 1)	First, you will need to configure a **“Clean Street”** field for each address where you want to start using this feature.  This is a field where a stripped down, “clean” version of your street address will be hosted.  This is the field, along with **City and State** , which is used to find a match. On the **MANAGE ADDRESSES** tab in the Setup page, edit the appropriate addresses and set this field.  Note that you might need to create these fields first.  If so, make it Text (255).
 
 > ![image](https://user-images.githubusercontent.com/6853052/71463481-8bcd5700-27dc-11ea-86ab-b2bd3a372612.png)
+
+2)	Next, switch to the AUTOMATION tab in the Setup page, and check the appropriate **“Check for Existing…”** field.  Press the Save Settings button to turn the feature on. 
+
+
+
+3)	Finally, you might want to update your existing data to use this functionality.  You don’t have to do this, but if you don’t, then it will only work with data moving forward.  In order to clean all data, you can either re-validate all records, which might be costly, or you can run a script in the Developer Console to **“clean”** all of your data.  Experienced administrators or developers should only attempt this last option.  In the future we may have a button that will clean up your data for you, but for now, it is a manual process through code.  Here is a sample that would clean 100 Lead records:
+
+```javascript  
+List<Lead> leadlist = [select Id, Street, CleanStreet__c 
+		      from Lead 
+		      where Street != null 
+		      and CleanStreet__c = null 
+		      and isConverted = false 
+		      limit 100];
+for(Lead l:leadlist) {
+    l.CleanStreet__c = SmartyStreets.Clean.AddressCleanse(l.Street);
+}
+update leadlist;
+```
+
+The key function is **SmartyStreets.Clean.AddressCleanse()**.  This function will clean any given street address and standardize it as needed by our function.
+Please do not hesitate to contact us using the support@toafinish.com email address. We will be happy to talk this through with you and help you to get your data cleaned.  In a future release, we expect to make it easy to do, but for now, it is an administrative function that isn’t easy.
+For custom objects or custom addresses, see the next two sections on how to set up your own trigger or process to do this same function yourself.
+ 
+### Custom Object Trigger Verifications
+
+If you have a custom address outside of the Lead, Account and Contact objects and want automated address verification, you will need to either create a custom trigger, which is explained here, or else create a custom process, explained in the following section.
+
+> *	Please note that triggers might be currently more reliable in the long run than processes, especially if bulk imports are intended for this object.  It will be potentially more complicated to set up a trigger, but it might be worth it for the reliability achieved.
+
+For triggers, first we must set up a couple helper classes.  Note that this must be done in a sandbox, and then deployed into production.  A production instance of Salesforce will not let you create classes or triggers directly, rather only through the sandbox process. 
+
+1)	**Go to Setup -> Custom Code -> Apex Classes and click the New button**.
+2)	When you press the New button, a blank textbox will come up.
+  
+GitHub.com Address Verification Sample Code Repository | 
+------------------------------------------------------ | -----
+https://github.com/ToAFinish/addressverification | 
+
+3)	Paste the Apex code that you can find in the **“class”** folder on our GitHub.com repository, linked to below.  The code from a file called **ScheduleBatchOfficeAddressVerification**, but before saving, you must modify the code a little in order to customize it for your particular custom object:
+> 
+a.	You can change the name of the Class.                                                                              
+b.	Replace **“Office__c”** on line 7 with the API name of your object.                                                                 
+c.	**Save**.                                                                                                                                                                                                                                                                          
+
+4)	Once complete, go to Setup  Object Manager  Create  Custom Objects.  Once there, scroll down to the **“Triggers”** area and press the New button.                                                                           
+
+5)	In the text area provided, fill in the code found in the “trigger” folder in our GitHub.com repository, see above.  The file is called **autoVerifyOfficeAddress** and again, you will need to make several changes to the code before it will work:
+> a.	You can change the name of the trigger                                                                                                                                                         
+b.	All instances of **“Office__c”** will need to be changed to match the API name of your selected object.                                                
+c.	All field names may need to be changed, depending on what your fields are called: **Street__c**, **City__c**, **State__c**, **Zip__c**, **AddressVerified__c** and **DoNotVerify__c** are all found in the code and might need to be changed to the correct name.                                                                                                                              
+d.	If you changed the name of the Apex Class in step 3 above, you will need to change it here too.                                                                          
+6)	When finished, press the Save button, and the trigger is now ready to run every time a record is updated.                                                                       
+
+### Custom Object Process Verifications
+
+If you have a custom address outside of the Lead, Account and Contact objects and want automated address verification, you will need to either create a custom trigger, which is explained in the section prior, or an easier solution is to build out a process to handle the verification.
+
+1)	**Go to Setup -> Process Automation -> Process Builder** and press the New button.
+2)	 Call the process what you will and then select **“a record changes”** under the The Process Starts When dropdown, and press the Save button.
+3)	Now click on the **“Add Object”** area and select your custom object under the Object field, and then select “when a record is created or edited” under the Start the process selection.  Click Save.
