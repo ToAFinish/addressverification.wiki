@@ -191,3 +191,6 @@ If you do not want to have addresses verified via triggers or processes as shown
 > 
 **a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.
 **b.**	You are able to also have an email sent to the current user when the job completes, IF it validated any addresses.  
+
+> ![image](https://user-images.githubusercontent.com/6853052/71464762-90940a00-27e0-11ea-965d-0aa54baa295e.png)
+
