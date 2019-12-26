@@ -229,7 +229,6 @@ Next, go to the object you want to verify, and find the “Buttons, Links and Ac
 Now, you will need to add this button to the layout, and you are good to go!
 
 
-
 A word about JavaScript buttons.  We still provide the code for JavaScript buttons in our repository.  These can be used in Classic Salesforce, but are no longer recommended by Salesforce.  If you are currently using Classic, it is OK to stay with them as they provide a somewhat faster experience, but our recommendation is to move to either a Lightning Component or a Visualforce page as described above.
 
 > # Setup for All Scenarios
