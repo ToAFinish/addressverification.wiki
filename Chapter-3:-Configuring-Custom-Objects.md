@@ -53,8 +53,13 @@ Clean Street | Text(255) | Used to copy a “clean” version of the street fiel
 Verification Used | Picklist | Choices are: SmartyStreets, Google Maps, UPS
 UTC Offset | Number (16,2) | Used to indicate how many hours different from GMT/UTC time
 Current Time | Formula (Text) | For the code for this field, please see code on the next page.  Note that you will need to set up the UTC Offset and the Daylight Savings? fields as described above.
+
 Non-SmartyStreets Data
 These fields are populated by sources outside of SmartyStreets and are not guaranteed to be 100% accurate.  If these fields are critical for you, please contact us at support@toafinish.com to discuss sources and how often they are updated.
+
+>
+Sample Field Name | Field Type | Field Description
+----------------- | ---------- | -----------------
 Island | Text (200) | This is for the name of the Island on which an address is located.  Only the Hawaiian and both sets of Spanish islands are supported. 
 Area Codes | Text(32) | Phone area codes supported in this zip code
 Urban Area Code	| Text (10) | Code for the primary Urban Area for the zip code, sourced from the 2010 Census.  
