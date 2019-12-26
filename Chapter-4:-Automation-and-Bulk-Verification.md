@@ -148,5 +148,10 @@ If you have a custom address outside of the Lead, Account and Contact objects an
 2)	 Call the process what you will and then select **“a record changes”** under the The **Process Starts When dropdown**, and press the **Save** button.
 3)	Now click on the **“Add Object”** area and select your custom object under the Object field, and then select “when a record is created or edited” under the **Start the process** selection.  Click **Save**.
 
-> 
-![image](https://user-images.githubusercontent.com/6853052/71464160-a6083480-27de-11ea-9a82-8325e1b764ec.png)
+> ![image](https://user-images.githubusercontent.com/6853052/71464160-a6083480-27de-11ea-9a82-8325e1b764ec.png) 
+
+ 
+4)	Now click the **Add Criteria** section on the left.
+
+5)	In the Add Criteria popup, you will need to fill out a few things.  First, name it something like “Not Verified”.  Next, you will need to add 5 conditions as shown below.  Note that the field names will be different, depending on what you have called your fields:
+
