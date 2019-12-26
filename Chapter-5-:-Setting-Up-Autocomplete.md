@@ -120,6 +120,8 @@ Newly released is the ability to verify one or more addresses in a step of a Flo
 
 All of the code to build the Lightning Components that work in the Flow, along with detailed instructions, can be found in the "flow" folder in our GitHub repository: 
 
+> ![image](https://user-images.githubusercontent.com/6853052/71464950-38a9d300-27e1-11ea-835a-68c825c166cb.png) 
+
 GitHub.com Address Verification Sample Code Repository |
 ------------------------------------------------------ |
 https://github.com/ToAFinish/addressverification |
