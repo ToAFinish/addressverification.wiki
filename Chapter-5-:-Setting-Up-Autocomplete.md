@@ -76,6 +76,7 @@ Does the object you are wanting to set up (e.g. Leads) use Record Types?  In ord
 ### Enabling the New Custom "Edit" Page for New Records
 
 Now we need to do two steps in order to use the new page we created:
+
 12) First, to enable the new custom New page on record edits or inserts, please do the following.  **Go to Setup -> Object Manager -> Leads -> "Buttons**, Links and Actions" and click the Edit link on the "New" label.
 
 13) Select the **AV Lead Override (New/Edit) page** and Save.  Now, when you add a new Lead, the custom Edit page should display (if you have access to it through your profile).
@@ -102,6 +103,7 @@ This step will allow you to use the autocomplete edit page with existing records
 18) IF you have more than one layout, you need to know which of the layouts are being used.  Click on the "Page Layout Assignments" and make a note of which page layouts are used.  For each one, you will need to do steps 19-21.
 19) Click "Edit" next to the Page Layout you want to modify
 20) Scroll to the "Buttons" section and click on the "Buttons" list in the top toolkit.  Drag down the "Edit" button into the "Custom Buttons" section.  You may want to remove the standard “Edit” button as well.  Save the Layout.
+
 21) Now go to a record of the type you just updated the layout for (e.g. Leads) and you will see the custom "Edit" button. Test and make sure it takes you to the new page.
 
 After testing as the System Administrator, now deploy to users.
@@ -109,6 +111,7 @@ After testing as the System Administrator, now deploy to users.
 22) We need to give everybody access to this new Edit page that was created.  **Go to Setup -> Custom Code  -> VisualForce Pages**.  
 
 23) Find a page with a name starting with "AV" and then named with the object name followed by the record type name, or "Standard" if no record types exist.  For example, for Leads, it would be "AV Lead Standard".  Click the "Security" link next to this page.
+
 > * Note: _**You might want to sort the list of VisualForce pages by the Last Modified Date so that the latest page created will be at the top**_ .
 24) Move over as many profiles as you want from the "Available Profiles" to the "Enabled Profiles".  If you only want some of your users to use the new edit page with auto-complete, then don't put their profile into the "Enabled Profiles".  Save when done.
 
