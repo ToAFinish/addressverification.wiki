@@ -165,4 +165,6 @@ Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 
 6)	Under the Conditions section, select “Customize the logic” and then enter the following, and then press the Save button:
     
-> ###	1 AND 2 AND ((3 AND 4) OR 5)
+> #####	1 AND 2 AND ((3 AND 4) OR 5)
+
+>  ![image](https://user-images.githubusercontent.com/6853052/71464480-7e659c00-27df-11ea-9336-31921fc94ad3.png)
