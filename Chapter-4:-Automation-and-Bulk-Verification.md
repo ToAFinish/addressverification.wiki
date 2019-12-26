@@ -89,7 +89,7 @@ We are introducing a new feature which allows you to immediately verify addresse
 
 2)	Next, switch to the AUTOMATION tab in the Setup page, and check the appropriate **“Check for Existing…”** field.  Press the Save Settings button to turn the feature on. 
 
-> ![image](https://user-images.githubusercontent.com/6853052/71469280-af999880-27ee-11ea-889c-69c7764d61d5.png
+> ![image](https://user-images.githubusercontent.com/6853052/71469280-af999880-27ee-11ea-889c-69c7764d61d5.png)
 
 3)	Finally, you might want to update your existing data to use this functionality.  You don’t have to do this, but if you don’t, then it will only work with data moving forward.  In order to clean all data, you can either re-validate all records, which might be costly, or you can run a script in the Developer Console to **“clean”** all of your data.  Experienced administrators or developers should only attempt this last option.  In the future we may have a button that will clean up your data for you, but for now, it is a manual process through code.  Here is a sample that would clean 100 Lead records:
 
