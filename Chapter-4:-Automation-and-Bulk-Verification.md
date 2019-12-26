@@ -66,3 +66,21 @@ You can turn on automatic verifications via Trigger for the Lead, Account and Co
 
 1)	**Go to Setup -> App -> Packaging -> Installed Packages**  and click on the Address Verification app.  Once there, you can click the **“Configure”** button.
 2)	In the Setup page, click the AUTOMATION tab, then select one or more of the “Automatically Verify” fields and press the **“Save Settings”** button.  You can select Accounts, Contacts or Leads.
+
+> ![image](https://user-images.githubusercontent.com/6853052/71463050-2dec3f80-27db-11ea-8058-d2412963b4da.png)
+
+This will now turn on the automated verification for these objects.  
+
+> * Note: **Please keep in mind that Salesforce does not allow verifications to happen in real time when a record is being updated or created.  The reason is that in order to verify the address, we are making a call out to SmartyStreets, and we are forced to make it in the background (asynchronous) instead of in real-time (synchronous).  What this means is that if you create a record with the automated trigger turned on, you will first see the record is not verified, but if you refresh it after a couple seconds, you then see the verification completed.  If this timing is a showstopper, please see the section on the advanced Autocomplete feature, where we overcome this issue, but add a little complexity to the process**.
+
+### Address Pre-Cleaning Option
+
+We are introducing a new feature which allows you to immediately verify addresses entered if they already exist in the system without having to make an API call and re-verify the same address again.  This feature is very helpful if duplicate values are often entered into your org.  For example, if multiple Leads with the same address are expected to be entered, you can often avoid re-validating the same address multiple times.
+
+> * Note that currently we have a few limitations for this new feature:
+o	_This only works with triggers.  Meaning when the verifications are automatic.  If you click the “Verify Addresses” buttons or schedule a job to clean up all addresses, this feature is not used_.
+o	_Only addresses in the same object will be checked for existing verifications.  So if you are creating a Lead and an Account with a verified address already exists, it will not see it_.
+o	_Only certain “critical” fields are copied to the new object, it is not completely populated with data the way a regular verification would_.
+o	_For organizations with a large amount of records, usually above 200,000 Accounts, Contacts or Leads, this may fail to work depending on several factors.  If this is your case, please contact support@toafinish.com so that we can work with you to see if you can use this feature_.
+
+1)	First, you will need to configure a **“Clean Street”** field for each address where you want to start using this feature.  This is a field where a stripped down, “clean” version of your street address will be hosted.  This is the field, along with City and State, which is used to find a match. On the MANAGE ADDRESSES tab in the Setup page, edit the appropriate addresses and set this field.  Note that you might need to create these fields first.  If so, make it Text (255).
