@@ -120,7 +120,8 @@ For triggers, first we must set up a couple helper classes.  Note that this must
 
 1)	**Go to Setup -> Custom Code -> Apex Classes and click the New button**.
 2)	When you press the New button, a blank textbox will come up.
-> ![image](https://user-images.githubusercontent.com/6853052/71464950-38a9d300-27e1-11ea-835a-68c825c166cb.png)                                                                       
+> ![image](https://user-images.githubusercontent.com/6853052/71464950-38a9d300-27e1-11ea-835a-68c825c166cb.png)   
+                                                                    
 GitHub.com Address Verification Sample Code Repository |
 ------------------------------------------------------ |
 https://github.com/ToAFinish/addressverification |
