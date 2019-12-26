@@ -55,6 +55,7 @@ UTC Offset | Number (16,2) | Used to indicate how many hours different from GMT/
 Current Time | Formula (Text) | For the code for this field, please see code on the next page.  Note that you will need to set up the UTC Offset and the Daylight Savings? fields as described above.
 
 Non-SmartyStreets Data
+
 These fields are populated by sources outside of SmartyStreets and are not guaranteed to be 100% accurate.  If these fields are critical for you, please contact us at support@toafinish.com to discuss sources and how often they are updated.
 
 >
