@@ -161,6 +161,8 @@ AddressVerified__c | Equals | Boolean | False
 Street__c | Does not equal | Global Contstant | $GlobalConstant.null
 City__c	| Does not equal | Global Contstant | $GlobalConstant.null
 State__c | Does not equal | Global Contstant | $GlobalConstant.null
+Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 
-
-Zip__c	Does not equal	Global Contstant	$GlobalConstant.null
+6)	Under the Conditions section, select “Customize the logic” and then enter the following, and then press the Save button:
+    
+> ###	1 AND 2 AND ((3 AND 4) OR 5)
