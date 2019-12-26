@@ -115,3 +115,13 @@ After testing as the System Administrator, now deploy to users.
 > #Autocomplete in a Flow
 
 Newly released is the ability to verify one or more addresses in a step of a Flow.  Either verifying an existing record, or verifying an address independently of any existing records.
+
+> ![image](https://user-images.githubusercontent.com/6853052/71465926-f766f280-27e3-11ea-8fb7-31ffd561ad2d.png)
+
+All of the code to build the Lightning Components that work in the Flow, along with detailed instructions, can be found in the "flow" folder in our GitHub repository: 
+
+GitHub.com Address Verification Sample Code Repository |
+------------------------------------------------------ |
+https://github.com/ToAFinish/addressverification |
+
+We hope you enjoy our Address Verification app for Salesforce!  Please do let us know if you run into any issues by simply emailing support@toafinish.com and asking any question.  We're here to help!
