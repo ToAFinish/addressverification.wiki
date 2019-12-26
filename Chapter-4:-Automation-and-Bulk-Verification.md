@@ -214,5 +214,4 @@ To see these logs, you first have to make sure that you have access to the objec
 ### Advanced Options
 
 Please explore our GitHub.com repository for ways that you can automate some of the address verification features within Salesforce.com.   We may also have code that is not included in the public repository yet, so let us know if have any specific requirements and can’t find what you need.  We cannot support this code for free, but please use it and contact us if you need technical assistance.
-
-> https://github.com/ToAFinish/addressverification
+> ![image](https://user-images.githubusercontent.com/6853052/71464950-38a9d300-27e1-11ea-835a-68c825c166cb.png)                      https://github.com/ToAFinish/addressverification
