@@ -120,7 +120,7 @@ For triggers, first we must set up a couple helper classes.  Note that this must
 
 1)	**Go to Setup -> Custom Code -> Apex Classes and click the New button**.
 2)	When you press the New button, a blank textbox will come up.
-  
+> ![image](https://user-images.githubusercontent.com/6853052/71464950-38a9d300-27e1-11ea-835a-68c825c166cb.png)                                                                       
 GitHub.com Address Verification Sample Code Repository |
 ------------------------------------------------------ |
 https://github.com/ToAFinish/addressverification |
@@ -185,7 +185,7 @@ Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 
 If you do not want to have addresses verified via triggers or processes as shown in the sections above, you can also schedule a daily job that will verify all addresses that need it.  
 
-1)	Go to Setup -> Packaging -> Installed -> Packages and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
+1)	**Go to Setup -> Packaging -> Installed -> Packages** and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
 
 2)	Click on the **AUTOMATION** tab and scroll down to the “Daily Scheduled Job” section.  Here is where you can turn on this job.  Most of it is self-explanatory, but a couple notes:
 > **a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.                                                                                                                     
