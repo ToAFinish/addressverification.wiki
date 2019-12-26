@@ -78,6 +78,7 @@ This will now turn on the automated verification for these objects.
 We are introducing a new feature which allows you to immediately verify addresses entered if they already exist in the system without having to make an API call and re-verify the same address again.  This feature is very helpful if duplicate values are often entered into your org.  For example, if multiple Leads with the same address are expected to be entered, you can often avoid re-validating the same address multiple times.
 
 > * Note that currently we have a few limitations for this new feature: 
+> * 
 o	_This only works with triggers.  Meaning when the verifications are automatic.  If you click the “Verify Addresses” buttons or schedule a job to clean up all addresses, this feature is not used_.
 
 o	_Only addresses in the same object will be checked for existing verifications.  So if you are creating a Lead and an Account with a verified address already exists, it will not see it_.
