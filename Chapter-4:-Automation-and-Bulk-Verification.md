@@ -44,3 +44,14 @@ extensions="smartystreets.VerifySelectedAddressesExt"
     		Controller="{!setCon}" />
 </apex:page>
 ```
+
+> Replace the highlighted **“Object_Name__c”** with the API name of the custom or standard object.  
+
+> * • Note: _Make sure to select the " Available for Lightning Experience, Lightning Communities, and the mobile app” option when creating the page, as this will allow it to appear in Lightning as well as Classic_.
+
+Next, go to the object you want to verify, and find the “Buttons, Links and Actions” section and then create a new button.  Set it as a “List Button” with the “Display Checkboxes (for Multi-Record Selection)” option ON, and have the behavior “Display in Existing Window without sidebar or header.”  Under the Content Source, select “Visualforce Page” and then select the page you created in the steps above.
+
+Now, you will need to add this button to the search layout as shown at the beginning of this chapter, and you are good to go!
+
+
+A word about JavaScript buttons.  We still provide the code for JavaScript buttons in our repository.  These can be used in Classic Salesforce, but are no longer recommended by Salesforce.  If you are currently using Classic, it is OK to stay with them as they provide a somewhat faster experience, but our recommendation is to move to either a Lightning Component or a Visualforce page as described above.
