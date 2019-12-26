@@ -71,7 +71,7 @@ You can turn on automatic verifications via Trigger for the Lead, Account and Co
 
 This will now turn on the automated verification for these objects.  
 
-> * Note: **Please keep in mind that Salesforce does not allow verifications to happen in real time when a record is being updated or created.  The reason is that in order to verify the address, we are making a call out to SmartyStreets, and we are forced to make it in the background (asynchronous) instead of in real-time (synchronous).  What this means is that if you create a record with the automated trigger turned on, you will first see the record is not verified, but if you refresh it after a couple seconds, you then see the verification completed.  If this timing is a showstopper, please see the section on the advanced Autocomplete feature, where we overcome this issue, but add a little complexity to the process**.
+> * Note: _**Please keep in mind that Salesforce does not allow verifications to happen in real time when a record is being updated or created.  The reason is that in order to verify the address, we are making a call out to SmartyStreets, and we are forced to make it in the background (asynchronous) instead of in real-time (synchronous).  What this means is that if you create a record with the automated trigger turned on, you will first see the record is not verified, but if you refresh it after a couple seconds, you then see the verification completed.  If this timing is a showstopper, please see the section on the advanced Autocomplete feature, where we overcome this issue, but add a little complexity to the process**_.
 
 ### Address Pre-Cleaning Option
 
@@ -121,23 +121,23 @@ For triggers, first we must set up a couple helper classes.  Note that this must
 1)	**Go to Setup -> Custom Code -> Apex Classes and click the New button**.
 2)	When you press the New button, a blank textbox will come up.
   
-GitHub.com Address Verification Sample Code Repository | 
------------------------------------------------------- | -----
-https://github.com/ToAFinish/addressverification | 
+GitHub.com Address Verification Sample Code Repository |
+------------------------------------------------------ |
+https://github.com/ToAFinish/addressverification |
 
 3)	Paste the Apex code that you can find in the **“class”** folder on our GitHub.com repository, linked to below.  The code from a file called **ScheduleBatchOfficeAddressVerification**, but before saving, you must modify the code a little in order to customize it for your particular custom object:
-> 
-a.	You can change the name of the Class.                                                                              
-b.	Replace **“Office__c”** on line 7 with the API name of your object.                                                                 
-c.	**Save**.                                                                                                                                                                                                                                                                          
+> **a.**	You can change the name of the Class.                                                                              
+**b.**	        Replace **“Office__c”** on line 7 with the API name of your object.                                                                 
+**c.**   	**Save**.                                                                                                                                                                                                                                                                          
 
 4)	Once complete, go to Setup  Object Manager  Create  Custom Objects.  Once there, scroll down to the **“Triggers”** area and press the New button.                                                                           
 
 5)	In the text area provided, fill in the code found in the “trigger” folder in our GitHub.com repository, see above.  The file is called **autoVerifyOfficeAddress** and again, you will need to make several changes to the code before it will work:
-> a.	You can change the name of the trigger                                                                                                                                                         
-b.	All instances of **“Office__c”** will need to be changed to match the API name of your selected object.                                                
-c.	All field names may need to be changed, depending on what your fields are called: **Street__c**, **City__c**, **State__c**, **Zip__c**, **AddressVerified__c** and **DoNotVerify__c** are all found in the code and might need to be changed to the correct name.                                                                                                                              
-d.	If you changed the name of the Apex Class in step 3 above, you will need to change it here too.                                                                          
+> **a.**	You can change the name of the trigger                                                                                                                                                         
+**b.**	All instances of **“Office__c”** will need to be changed to match the API name of your selected object.                                                
+**c.**	All field names may need to be changed, depending on what your fields are called: **Street__c**, **City__c**, **State__c**, **Zip__c**, **AddressVerified__c** and **DoNotVerify__c** are all found in the code and might need to be changed to the correct name.                                                                                                                              
+**d.**	If you changed the name of the Apex Class in step 3 above, you will need to change it here too.                        
+                                                                       
 6)	When finished, press the Save button, and the trigger is now ready to run every time a record is updated.                                                                       
 
 ### Custom Object Process Verifications
