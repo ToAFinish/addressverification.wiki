@@ -14,6 +14,6 @@ You can set up a button to verify multiple addresses at one time from a standard
 
 > ![image](https://user-images.githubusercontent.com/6853052/71462450-4a877800-27d9-11ea-8f3b-6a1f5df84fc9.png)
 
-#### From the list of available buttons, select the one called “Verify Selected Addresses” and press the **->** arrow button.  Next, press the **Save** button. 
+>  From the list of available buttons, select the one called “Verify Selected Addresses” and press the **->** arrow button.  Next, press the **Save** button. 
 
 ![image](https://user-images.githubusercontent.com/6853052/71462563-9fc38980-27d9-11ea-9846-994605d9b1a1.png)
