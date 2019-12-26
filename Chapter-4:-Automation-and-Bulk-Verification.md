@@ -154,4 +154,13 @@ If you have a custom address outside of the Lead, Account and Contact objects an
 4)	Now click the **Add Criteria** section on the left.
 
 5)	In the Add Criteria popup, you will need to fill out a few things.  First, name it something like “Not Verified”.  Next, you will need to add 5 conditions as shown below.  Note that the field names will be different, depending on what you have called your fields:
+> 
+Field | Operator | Type | Value
+----- | -------- | ---- | -----
+AddressVerified__c | Equals | Boolean | False
+Street__c | Does not equal | Global Contstant | $GlobalConstant.null
+City__c	| Does not equal | Global Contstant | $GlobalConstant.null
+State__c | Does not equal | Global Contstant | $GlobalConstant.null
 
+
+Zip__c	Does not equal	Global Contstant	$GlobalConstant.null
