@@ -22,3 +22,7 @@ You can set up a button to verify multiple addresses at one time from a standard
 #### The button will now be available from any Lead list view. You can select as many records as you want, up to 100 and then press the Verify Selected Addresses.  
 
 > ![image](https://user-images.githubusercontent.com/6853052/71462697-21b3b280-27da-11ea-8f33-cee2da8b3028.png)
+
+> * Please note several things when verifying multiple addresses at once:
+1)	You will use up a SmartyStreets.com Address Lookup for every address.  So, even though you verify 100 at a time, you are still charged for 100.
+2)	If addresses are very long, sometimes Salesforce.com (not SmartyStreets) will choke on multiple verifications at once, and will show you an error.  If that happens, please try selecting less addresses and trying again.
