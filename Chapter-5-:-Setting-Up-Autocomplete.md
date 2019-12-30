@@ -14,7 +14,7 @@ n this section you will learn to configure the autocomplete feature in your Sale
 
 > ![image](https://user-images.githubusercontent.com/6853052/71465305-3d22bb80-27e2-11ea-9d11-9fcc4bd5404c.png)
 
-3)	Finally, make sure that the address you want to use with Autocomplete is set up in the configuration page.  If you are not sure, go to Setup  App   Packeging   Installed Packages  Address Verification  Configure, and click on the “Manage Addresses” tab.  The address must be listed here.  If not, then it must be added.  
+3)	Finally, make sure that the address you want to use with Autocomplete is set up in the configuration page.  If you are not sure, go to Setup -> Apps -> Packaging -> Installed Packages -> Address Verification -> Configure, and click on the “Manage Addresses” tab.  The address must be listed here.  If not, then it must be added.  
 a.	Also, the Country field, as well as the required fields must be populated on the address record.  Note that only US addresses are supported at this time, but the Country field must still be available in order for it to work.
 b.	You can turn on the Street 2 field by populating this field and also turning on the “Use Street 2 with Autocomplete” feature at the bottom of the address configuration.  
 c.	You can enforce a correct address by removing the “Use as Is” button when saving, by turning on the “Stop record creation on bad addresses (Autocomplete only)” feature also towards the bottom of the address configuration.
