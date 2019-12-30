@@ -3,7 +3,7 @@
 > ## T
 he initial steps in the configuration are completed by clicking the “Configure” button on the Address Verification package after it has been installed and pasting in the Security Token you will pull from the installation process detailed below.  If you have already left the package installation screen, you can get back to the configuration page, by clicking:
 
- **Setup -> App -> Packaging -> Installed Packages -> Address Verification -> Configure**
+ **Setup -> Apps -> Packaging -> Installed Packages -> Address Verification -> Configure**
 
 Click on the “Configure” link next to the Address Verification package.
 
