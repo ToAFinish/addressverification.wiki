@@ -197,3 +197,9 @@
 * AutoVerify Copy Fix
 * fixed null geocoding reply on some international addresses
 
+# 6.0 (to 6.0.1)
+12/29/2019 -> 12/30/2019
+
+* Verified By User field
+* Pro version of AutoComplete option to perform only one verification
+
