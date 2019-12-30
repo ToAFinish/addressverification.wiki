@@ -64,7 +64,7 @@ Depending on the amount of records in Salesforce, and the ongoing process of ing
 
 You can turn on automatic verifications via Trigger for the Lead, Account and Contact objects in Salesforce.  This will automatically verify any addresses configured on these objects whenever they are imported or updated.  This feature is easy to turn on:
 
-1)	**Go to Setup -> App -> Packaging -> Installed Packages**  and click on the Address Verification app.  Once there, you can click the **“Configure”** button.
+1)	**Go to Setup -> Apps -> Packaging -> Installed Packages**  and click on the Address Verification app.  Once there, you can click the **“Configure”** button.
 2)	In the Setup page, click the AUTOMATION tab, then select one or more of the “Automatically Verify” fields and press the **“Save Settings”** button.  You can select Accounts, Contacts or Leads.
 
 > ![image](https://user-images.githubusercontent.com/6853052/71463050-2dec3f80-27db-11ea-8058-d2412963b4da.png)
