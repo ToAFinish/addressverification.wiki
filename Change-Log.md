@@ -197,7 +197,7 @@
 * AutoVerify Copy Fix
 * fixed null geocoding reply on some international addresses
 
-# 6.0 (to 6.0.1)
+# 6.0 MAJOR RELEASE (to 6.0.1)
 12/29/2019 -> 12/30/2019
 
 * Verified By User field
