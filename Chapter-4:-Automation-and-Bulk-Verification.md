@@ -186,7 +186,7 @@ Zip__c | Does not equal | Global Contstant | $GlobalConstant.null
 
 If you do not want to have addresses verified via triggers or processes as shown in the sections above, you can also schedule a daily job that will verify all addresses that need it.  
 
-1)	**Go to Setup -> Packaging -> Installed -> Packages** and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
+1)	**Go to Setup -> Apps -> Packaging -> Installed Packages** and click on the **Address Verification** app.  Once inside, click on the **Configure** button to take you to the setup page.
 
 2)	Click on the **AUTOMATION** tab and scroll down to the “Daily Scheduled Job” section.  Here is where you can turn on this job.  Most of it is self-explanatory, but a couple notes:
 > **a.**	If you enter a value other than 0 in the **expire validations > X days** field, then any validations that were done prior to that number of days in the past will be re-validated when the job runs.  This is helpful for organizations that must validate their addresses periodically.                                                                                                                     
