@@ -197,9 +197,44 @@
 * AutoVerify Copy Fix
 * fixed null geocoding reply on some international addresses
 
-# 6.0 MAJOR RELEASE (to 6.0.1)
-12/29/2019 -> 12/30/2019
+# 6.0 MAJOR RELEASE (to 6.0.20)
+12/29/2019 -> 4/6/2020
 
 * Verified By User field
 * Pro version of AutoComplete option to perform only one verification
+* Insert/Edit Lightning Component Layout Required Fields Support
+* Return Code bug fix on multiple identical bad addresses
+* Final security scan updates and test coverage increases
+* Second set of authentication credentials out of beta
+* Error catching improvement in batch code
+* CloneSourceId Field error correction
+* ZipInfo Support for 5+4 zip codes, Bad addresses, Null zip code
+* Classic edit page controllers (EditAccountController, EditContactController, EditLeadController) hard-coded record fix
+* Fix for cleaning addresses with dashes in the number part
+* Fix for Clean function errors with PO Boxes
+* Anonymous Statistics Redirect
+* Error Messaging Updates
 
+# 6.1 MAJOR RELEASE (to 6.1.5)
+2/10/2020 to 2/18/2020
+
+* Verification of physical addresses (email and phone coming soon). New version includes increased settings security and a new Lightning component to confirm verified address before saving.
+* Hiding Irrelevant Lightning Components from record layout editor
+
+# 6.2 MAJOR RELEASE (to 6.2.2)
+3/5/2020 to 3/18/2020
+
+* Support for triggers on custom objects
+* Verify and confirm Lightning Component
+
+# 6.3 MAJOR RELEASE (to 6.3.2)
+3/19/2020 to 4/21/2020
+
+* Internal testing for guest verifications
+* Messaging Update
+* Removed alert in Classic
+
+# 6.4 MAJOR RELEASE 
+4/21/2020
+
+* Email and Phone Verification Release, individual testing
