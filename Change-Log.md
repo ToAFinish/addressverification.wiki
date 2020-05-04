@@ -234,9 +234,15 @@
 * Messaging Update
 * Removed alert in Classic
 
-# 6.4 MAJOR RELEASE (to 6.4.1)
-4/21/2020 to 4/27/2020
+# 6.4 (to 6.4.2)
+4/21/2020 to 4/28/2020
 
 * Email and Phone Verification Release, individual testing
 * Security Scan Tweaks
 * Added "Including results for" in the Google Search option
+
+# 6.5 MAJOR RELEASE
+5/2/2020
+
+* Email and Phone Verification for custom objects
+
