@@ -241,18 +241,19 @@
 * Security Scan Tweaks
 * Added "Including results for" in the Google Search option
 
-# 6.5 MAJOR RELEASE (to 6.5.7)
-5/2/2020 to 6/19/2020
+# 6.5 MAJOR RELEASE (to 6.5.8)
+5/2/2020 to 6/30/2020
 
 * Email and Phone Verification for custom objects
 * Clean Street population during verification
 * 1-Line verification extended to custom objects
 * Secondary verification fixes
 * Updates to NOT return a code if address is blank
+* Fix for Nightly scheduled job SOQL filters case sensitivity
 * Misc Fixes
 
-# 6.7 MAJOR RELEASE (to 6.7.2)
-6/16/2020 to 6/19/2020
+# 6.7 MAJOR RELEASE (to 6.7.3)
+6/16/2020 to 6/30/2020
 
 * Background verification LWC
 * Optional hiding of 2nd button on the Verify And Confirm Component
