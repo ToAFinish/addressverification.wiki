@@ -252,9 +252,11 @@
 * Fix for Nightly scheduled job SOQL filters case sensitivity
 * Misc Fixes
 
-# 6.7 MAJOR RELEASE (to 6.7.3)
-6/16/2020 to 6/30/2020
+# 6.7 MAJOR RELEASE (to 6.7.9)
+6/16/2020 to 7/8/2020
 
 * Background verification LWC
 * Optional hiding of 2nd button on the Verify And Confirm Component
 * Feature Parameters: Beta via remote settings
+* Unique Zip Code handling (e.g. 12345)
+* Google Maps partial verification handling improvements
