@@ -241,8 +241,8 @@
 * Security Scan Tweaks
 * Added "Including results for" in the Google Search option
 
-# 6.5 MAJOR RELEASE (to 6.5.8)
-5/2/2020 to 6/30/2020
+# 6.5 MAJOR RELEASE (to 6.5.9)
+5/2/2020 to 7/13/2020
 
 * Email and Phone Verification for custom objects
 * Clean Street population during verification
