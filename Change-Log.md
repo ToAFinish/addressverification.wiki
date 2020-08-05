@@ -252,11 +252,20 @@
 * Fix for Nightly scheduled job SOQL filters case sensitivity
 * Misc Fixes
 
-# 6.7 MAJOR RELEASE (to 6.7.9)
-6/16/2020 to 7/8/2020
+# 6.7 MAJOR RELEASE (to 6.7.13)
+6/16/2020 to 7/28/2020
 
 * Background verification LWC
 * Optional hiding of 2nd button on the Verify And Confirm Component
 * Feature Parameters: Beta via remote settings
 * Unique Zip Code handling (e.g. 12345)
 * Google Maps partial verification handling improvements
+* Improvements on Batch Apex handling
+
+# 6.8 
+8/5/2020
+
+* NEW Autocomplete Lightning Components, verifying before one DML call
+* Major update to response for partial address matches
+* New "Less Strict Verifications" option on addresses
+* Significant data increase on Footnotes field population
