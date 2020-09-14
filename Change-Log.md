@@ -262,10 +262,16 @@
 * Google Maps partial verification handling improvements
 * Improvements on Batch Apex handling
 
-# 6.8 
-8/5/2020
+# 6.8 (to 6.8.15)
+8/5/2020 to 9/9/2020
 
 * NEW Autocomplete Lightning Components, verifying before one DML call
 * Major update to response for partial address matches
 * New "Less Strict Verifications" option on addresses
 * Significant data increase on Footnotes field population
+
+# 6.9 MAJOR RELEASE (to 6.9.1)
+9/9/2020 to 9/13/2020
+
+* Background Verification LWC improvements
+* Security Scan Updates
