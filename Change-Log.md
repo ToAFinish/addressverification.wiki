@@ -270,8 +270,14 @@
 * New "Less Strict Verifications" option on addresses
 * Significant data increase on Footnotes field population
 
-# 6.9 MAJOR RELEASE (to 6.9.1)
-9/9/2020 to 9/13/2020
+# 6.9 MAJOR RELEASE (to 6.9.3)
+9/9/2020 to 9/21/2020
 
 * Background Verification LWC improvements
 * Security Scan Updates
+
+# 6.10 LIMITED (to 6.10.1)
+9/18/2020 to 9/21/2020
+
+* New Queueable Apex Jobs optionally replacing Batch jobs for triggers and processes
+
