@@ -276,8 +276,9 @@
 * Background Verification LWC improvements
 * Security Scan Updates
 
-# 6.10 LIMITED (to 6.10.1)
-9/18/2020 to 9/21/2020
+# 6.10 MAJOR RELEASE (to 6.10.2)
+9/18/2020 to 9/28/2020
 
 * New Queueable Apex Jobs optionally replacing Batch jobs for triggers and processes
+* Security Scan Updates
 
