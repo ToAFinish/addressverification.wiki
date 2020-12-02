@@ -284,8 +284,8 @@
 * Updates to required fields for Lightning components
 * Daily Scheduled Job fixes around limits and filters
 
-# 6.11 MAJOR RELEASE (to 6.11.1)
-11/30/2020
+# 6.11 MAJOR RELEASE (to 6.11.3)
+11/30/2020 to 12/2/2020
 
 * Security Scan Updates
 * New TLS upgrade for api.AddressVerificationApp.com
