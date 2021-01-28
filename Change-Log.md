@@ -284,8 +284,28 @@
 * Updates to required fields for Lightning components
 * Daily Scheduled Job fixes around limits and filters
 
-# 6.11 MAJOR RELEASE (to 6.11.3)
-11/30/2020 to 12/2/2020
+# 6.11 MAJOR RELEASE (to 6.11.11)
+11/30/2020 to 1/19/2021
 
 * Security Scan Updates
 * New TLS upgrade for api.AddressVerificationApp.com
+
+# 6.12-14 PRIVATE RELEASE (to 6.14.2)
+12/30/2020 to 1/28/2021
+
+* New Full Address datapoint - displaying the fully formatted address
+* New Full Thoroughfare datapoint - displaying the full street with street designation
+* New Address Format datapoint - displaying how an address should be formatted (for international)
+* New Street3 datapoint
+* New Street4 datapoint
+* New Dependent Locality datapoint
+* New/Updated Dependent Locality Name datapoint
+* New Post Box datapoint
+* New Sub Building datapoint
+* New Force Native and Force Latin options per address to enforce output format/language
+* Data Mapping check for missing fields in mapping
+* New Use ISO 3 Country Codes option for ANSI-3-character codes for countries in output
+* Improved error handling
+* Autocomplete Lightning New and Edit components switch to 1 column on narrow screens
+* Limited Autocomplete New and Edit component support for Mobile (BETA)
+
