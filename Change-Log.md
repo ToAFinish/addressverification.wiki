@@ -309,3 +309,8 @@
 * Autocomplete Lightning New and Edit components switch to 1 column on narrow screens
 * Limited Autocomplete New and Edit component support for Mobile (BETA)
 
+# 6.15 PUBLIC RELEASE (to 6.15.3)
+2/1/2021 to 2/3/2021
+
+* SmartyStreets Error 400 (malformed request, usually from bad data) Handling
+* New Security Review Updates
