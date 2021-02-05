@@ -315,3 +315,4 @@
 * SmartyStreets Error 400 (malformed request, usually from bad data) Handling
 * New Security Review Updates
 * Deprecation of old code
+* Annual page updates, deprecation of Twitter page
