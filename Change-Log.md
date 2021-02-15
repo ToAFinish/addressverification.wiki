@@ -47,7 +47,7 @@
 * Removal of batch restriction up to 50000 per batch job
 
 # 4.11 (to 4.11.13)
-12/12/2018 -> 1/8/2018
+12/12/2018 -> 1/8/2019
 
 * New "Did You Mean" Google feature when verification fails
 * removal of all optional fields from Account, Contact, Lead, 
@@ -309,8 +309,8 @@
 * Autocomplete Lightning New and Edit components switch to 1 column on narrow screens
 * Limited Autocomplete New and Edit component support for Mobile (BETA)
 
-# 6.15 PUBLIC RELEASE (to 6.15.6)
-2/1/2021 to 2/11/2021
+# 6.15 PUBLIC RELEASE (to 6.15.7)
+2/1/2021 to 2/14/2021
 
 * SmartyStreets Error 400 (malformed request, usually from bad data) Handling
 * New Security Review Updates
