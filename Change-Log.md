@@ -318,7 +318,8 @@
 * Annual page updates, deprecation of Twitter page
 * Batch Apex Job error handling - notice reduction
 
-# 6.16 MAJOR RELEASE (to 6.16.3)
-2/11/2021 to 2/15/2021
+# 6.16 MAJOR RELEASE (to 6.16.5)
+2/11/2021 to 2/19/2021
 
 * New Address Verification NonAdmin permission set for non-admin users of the app
+* Error handling and messaging improvements
