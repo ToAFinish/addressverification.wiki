@@ -326,4 +326,4 @@
 * New "Sync All Page Assignments" admin function
 * Autocomplete Edit page Record Type improvements
 * New Canadian Address format improvements
-* Fix for Verification Logs not being created in triggers when the "Log ALL" option is on
+* Fix for Verification Logs not being always created when the "Log ALL" option is on
