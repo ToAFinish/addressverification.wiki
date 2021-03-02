@@ -318,11 +318,12 @@
 * Annual page updates, deprecation of Twitter page
 * Batch Apex Job error handling - notice reduction
 
-# 6.16 MAJOR RELEASE (to 6.16.10)
-2/11/2021 to 2/24/2021
+# 6.16 MAJOR RELEASE (to 6.16.11)
+2/11/2021 to 3/2/2021
 
 * New Address Verification NonAdmin permission set for non-admin users of the app
 * Error handling and messaging improvements
 * New "Sync All Page Assignments" admin function
 * Autocomplete Edit page Record Type improvements
 * New Canadian Address format improvements
+* Fix for Verification Logs not being created in triggers when the "Log ALL" option is on
