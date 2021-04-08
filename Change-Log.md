@@ -318,8 +318,8 @@
 * Annual page updates, deprecation of Twitter page
 * Batch Apex Job error handling - notice reduction
 
-# 6.16 MAJOR RELEASE (to 6.16.11)
-2/11/2021 to 3/2/2021
+# 6.16 MAJOR RELEASE (to 6.16.28)
+2/11/2021 to 4/8/2021
 
 * New Address Verification NonAdmin permission set for non-admin users of the app
 * Error handling and messaging improvements
@@ -327,3 +327,16 @@
 * Autocomplete Edit page Record Type improvements
 * New Canadian Address format improvements
 * Fix for Verification Logs not being always created when the "Log ALL" option is on
+* Improved handling of "Attn:" and other Non-standard information in Street 2 and Street 3 fields
+* Fix for emailed "Payment Required" error on some International addresses
+* Locking of API field names after configuration
+* Scheduled daily job naming error fixes
+* Apostrophes fixed in Autocomplete for US addresses 
+* Support for Custom triggers on Standard objects (Standard triggers turned off)
+* Support for verifications of addresses with fields too short for entire content
+* Autocomplete misc error handling and bug fixes
+* Phone Verification bug fixes
+* Email Verification bug fixes
+* Field-level security improvements for fields with read-only but no edit access
+* Improvements to guest user verifications via email service
+
