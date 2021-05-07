@@ -318,8 +318,8 @@
 * Annual page updates, deprecation of Twitter page
 * Batch Apex Job error handling - notice reduction
 
-# 6.16 MAJOR RELEASE (to 6.16.39)
-2/11/2021 to 5/3/2021
+# 6.16 MAJOR RELEASE (to 6.16.40)
+2/11/2021 to 5/7/2021
 
 * New Address Verification NonAdmin permission set for non-admin users of the app
 * Error handling and messaging improvements
@@ -341,3 +341,4 @@
 * Improvements to guest user verifications via email service
 * New Implementation Guide PDF version
 * Billing Address copied to Mailing Address with custom Lightning component for Inserting Contacts
+* Billing and Shipping Addresses copied to Orders, Quotes and Contracts when using custom Lightning component
