@@ -342,3 +342,8 @@
 * New Implementation Guide PDF version
 * Billing Address copied to Mailing Address with custom Lightning component for Inserting Contacts
 * Billing and Shipping Addresses copied to Orders, Quotes and Contracts when using custom Lightning component
+
+# 6.17 RELEASE (to 6.17.1)
+5/14/2021 to 5/16/2021
+
+* New LW component autocompleteExtension for including autocomplete in custom components
