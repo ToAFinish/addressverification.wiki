@@ -343,11 +343,15 @@
 * Billing Address copied to Mailing Address with custom Lightning component for Inserting Contacts
 * Billing and Shipping Addresses copied to Orders, Quotes and Contracts when using custom Lightning component
 
-# 6.17 RELEASE (to 6.17.8)
-5/14/2021 to 6/14/2021
+# 6.17 RELEASE (to 6.17.15)
+5/14/2021 to 7/22/2021
 
 * New LW component autocompleteExtension for including autocomplete in custom components
 * Code reduction and CPU time limit checking
 * Unit field population from sub building instead of premise on International verifications
 * Support for different languages (native/latin) in verification of a single record
 * Background job filter bug fix when using "Bad or Blank Address" return code
+* Improved Error Reporting
+* Street 2 changes now unverifies an address (if Street 2 is configured)
+* Misc. Bug Fixes
+
