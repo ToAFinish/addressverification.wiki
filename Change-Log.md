@@ -355,3 +355,10 @@
 * Street 2 changes now unverifies an address (if Street 2 is configured)
 * Misc. Bug Fixes
 
+# 6.18 RELEASE (to 6.18.3)
+8/5/2021 to 8/10/2021
+
+* New Enhanced Matching option for the US Code API from SmartyStreets
+* Change to allow verification of exact same address pre-verified on same object (if requested)
+* Fix to email reporting verification status for daily scheduled jobs (resets numbers each day)
+* New BETA of SOQL Builder tool for Scheduled Jobs
