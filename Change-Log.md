@@ -370,3 +370,12 @@
 * Misc. Bug fixes
 * Restricted International address matching on non-exact addresses
 
+# 6.20-21 LIMITED RELEASE (to 6.21.2)
+9/15/2021 to 9/21/2021
+
+* New Tooltips on the Configuration page
+* BETA Background Job Verifications from Reports
+* BETA Background Job Verifications from List Views
+* BackgroundVerificationTracker Error Handling Improvements
+* Removal of "Customize Application" rights dependency for app usage with restricted logins
+* Truncation of Phone/Email data population to fit field size on verification
