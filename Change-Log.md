@@ -370,12 +370,14 @@
 * Misc. Bug fixes
 * Restricted International address matching on non-exact addresses
 
-# 6.20-21 LIMITED RELEASE (to 6.21.3)
-9/15/2021 to 9/30/2021
+# 6.20-21 LIMITED RELEASE (to 6.21.6)
+9/15/2021 to 10/29/2021
 
 * New Tooltips on the Configuration page
 * BETA Background Job Verifications from Reports
 * BETA Background Job Verifications from List Views
-* BackgroundVerificationTracker Error Handling Improvements
+* BackgroundVerificationTracker Error Handling Improvements in Lightning Console
 * Removal of "Customize Application" rights dependency for app usage with restricted logins
 * Truncation of Phone/Email data population to fit field size on verification
+* Dynamic handling of City with International verifications (Location | Dependent Locality)
+
