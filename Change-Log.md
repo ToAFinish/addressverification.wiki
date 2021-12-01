@@ -370,8 +370,8 @@
 * Misc. Bug fixes
 * Restricted International address matching on non-exact addresses
 
-# 6.20-21 LIMITED RELEASE (to 6.21.6)
-9/15/2021 to 10/29/2021
+# 6.20-22 LIMITED RELEASE (to 6.21.6)
+9/15/2021 to 11/29/2021
 
 * New Tooltips on the Configuration page
 * BETA Background Job Verifications from Reports
@@ -380,4 +380,14 @@
 * Removal of "Customize Application" rights dependency for app usage with restricted logins
 * Truncation of Phone/Email data population to fit field size on verification
 * Dynamic handling of City with International verifications (Location | Dependent Locality)
+
+
+# 6.23 MAJOR RELEASE (to 6.23.2)
+11/15/2021 to 11/29/2021
+
+* International Autocomplete Pro support
+* New version of the Implementation Guide
+* Reduction of SOQL queries in test classes visible to the end user
+* Ability for support team to turn off error emails remotely
+* Ability for end user to specify which countries are "basic" packages with SmartyStreets
 
