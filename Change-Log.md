@@ -390,4 +390,6 @@
 * Reduction of SOQL queries in test classes visible to the end user
 * Ability for support team to turn off error emails remotely
 * Ability for end user to specify which countries are "basic" packages with SmartyStreets
+* "Verify International Settings" button to ensure you have access to this function
+* 
 
