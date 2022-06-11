@@ -395,6 +395,9 @@
 # 6.24 MAJOR RELEASE (to 6.24.19)
 1/13/2022 to 6/9/2022
 
-* 
-
-
+* Verify and Confirm option to remain always open
+* Aura component extension for building into custom Aura components
+* Populate Info from partially confirmed International Addresses
+* Button to delete Zip Code Lookup records
+* Autocomplete component (New and Edit) "Do Not Verify" field support
+* Bug fixes
