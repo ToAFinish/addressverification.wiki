@@ -382,8 +382,8 @@
 * Dynamic handling of City with International verifications (Location | Dependent Locality)
 
 
-# 6.23 MAJOR RELEASE (to 6.23.2)
-11/15/2021 to 11/29/2021
+# 6.23 MAJOR RELEASE (to 6.23.5)
+11/15/2021 to 2/28/2022
 
 * International Autocomplete Pro support
 * New version of the Implementation Guide
@@ -391,5 +391,10 @@
 * Ability for support team to turn off error emails remotely
 * Ability for end user to specify which countries are "basic" packages with SmartyStreets
 * "Verify International Settings" button to ensure you have access to this function
+
+# 6.24 MAJOR RELEASE (to 6.24.19)
+1/13/2022 to 6/9/2022
+
 * 
+
 
