@@ -1,5 +1,6 @@
 > Please be advised that this roadmap is meant as a look into what our current major priorities are, and is not in any way to be taken as a firm release plan.  Do not base purchasing decisions, or make business plans around these dates.
 
+[ THIS ROADMAP IS NO LONGER MAINTAINED FOR THE TIME BEING ]
 
 ## 12/31/2019 End of Year Release
 
