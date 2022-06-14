@@ -392,8 +392,8 @@
 * Ability for end user to specify which countries are "basic" packages with SmartyStreets
 * "Verify International Settings" button to ensure you have access to this function
 
-# 6.24 MAJOR RELEASE (to 6.24.19)
-1/13/2022 to 6/9/2022
+# 6.24 MAJOR RELEASE (to 6.24.20)
+1/13/2022 to 6/14/2022
 
 * Verify and Confirm option to remain always open
 * Aura component extension for building into custom Aura components
