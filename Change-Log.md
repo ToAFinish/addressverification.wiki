@@ -402,13 +402,14 @@
 * Autocomplete component (New and Edit) "Do Not Verify" field support
 * Bug fixes
 
-# 6.26 MAJOR RELEASE (to 6.26.2)
-6/24/2022 to 7/15/2022
+# 6.26 MAJOR RELEASE (to 6.26.7)
+6/24/2022 to 8/16/2022
 
 * Deprecation of "Autocomplete Key" or "Embedded Key" for usage with Autocomplete
 * Addition of new set of Authentication Keys for potential use with Autocomplete
 * Addition of County and County FIPs to verifications of zip code only (no street address)
 * Security Fixes
 * Misc bug fixes
-
+* Improved Error Messaging
+* International Batch Job Fixes
 
