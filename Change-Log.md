@@ -413,3 +413,7 @@
 * Improved Error Messaging
 * International Batch Job Fixes
 
+# 6.27 MAJOR RELEASE (to 6.27.1)
+9/18/2022 to 9/20/2022
+
+* Security Fixes
