@@ -413,7 +413,11 @@
 * Improved Error Messaging
 * International Batch Job Fixes
 
-# 6.27 MAJOR RELEASE (to 6.27.1)
-9/18/2022 to 9/20/2022
+# 6.27 MAJOR RELEASE (to 6.27.5)
+9/18/2022 to 10/3/2022
 
 * Security Fixes
+* "Background Jobs" changed to "Batch Jobs"
+* Additions of Batch Job: Name and Email(s) fields for Batch Jobs
+* Terminology updates and clarifications
+* New Implementation Guide
