@@ -422,3 +422,4 @@
 * Terminology updates and clarifications
 * New Implementation Guide
 * Fix for Batch Jobs where query is too long
+* Fix for white space in trigger calls
