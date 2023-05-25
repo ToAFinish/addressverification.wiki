@@ -413,13 +413,18 @@
 * Improved Error Messaging
 * International Batch Job Fixes
 
-# 6.27 MAJOR RELEASE (to 6.27.7)
-9/18/2022 to 10/8/2022
+# 6.27 MAJOR RELEASE (to 6.27.27)
+9/18/2022 to 3/18/2023
 
 * Security Fixes
+* Stronger Enhanced API support from Smarty.com
+* New "Licenses" field on Configure page for non-standard Smarty.com clients
+* Support for deprecation of Smarty.com Free Autocomplete (only Pro supported now)
 * "Background Jobs" changed to "Batch Jobs"
 * Additions of Batch Job: Name and Email(s) fields for Batch Jobs
 * Terminology updates and clarifications
-* New Implementation Guide
 * Fix for Batch Jobs where query is too long
 * Fix for white space in trigger calls
+* Fix for backward and forward slashes
+* Fix for Smarty.com bug with false positive LargeChange reporting on thoroughfares
+* Misc. bug fixes
