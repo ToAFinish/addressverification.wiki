@@ -413,8 +413,8 @@
 * Improved Error Messaging
 * International Batch Job Fixes
 
-# 6.27 MAJOR RELEASE (to 6.27.27)
-9/18/2022 to 3/18/2023
+# 6.27 MAJOR RELEASE (to 6.27.30)
+9/18/2022 to 6/29/2023
 
 * Security Fixes
 * Stronger Enhanced API support from Smarty.com
@@ -427,4 +427,6 @@
 * Fix for white space in trigger calls
 * Fix for backward and forward slashes
 * Fix for Smarty.com bug with false positive LargeChange reporting on thoroughfares
+* Increased the timeout for the API calls to 12 seconds to overcome a new timeout error
+* Updated DVP footnotes: https://www.smarty.com/docs/usps-cycle-o
 * Misc. bug fixes
