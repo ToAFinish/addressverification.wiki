@@ -413,8 +413,8 @@
 * Improved Error Messaging
 * International Batch Job Fixes
 
-# 6.27 MAJOR RELEASE (to 6.27.30)
-9/18/2022 to 6/29/2023
+# 6.27 MAJOR RELEASE (to 6.27.51)
+9/18/2022 to 2/7/2024
 
 * Security Fixes
 * Stronger Enhanced API support from Smarty.com
@@ -429,4 +429,28 @@
 * Fix for Smarty.com bug with false positive LargeChange reporting on thoroughfares
 * Increased the timeout for the API calls to 12 seconds to overcome a new timeout error
 * Updated DVP footnotes: https://www.smarty.com/docs/usps-cycle-o
+* Misc. bug fixes
+
+# 6.28-33 LIMITED RELEASES
+9/23/2022 to 2/14/2024
+
+* Security Improvements
+* New Feature Testing
+
+# 6.34 MAJOR RELEASE (to 6.34.26)
+10/19/2023 to 2/27/2024
+
+* Security Fixes
+* Newly rewritten Batch Job module
+  * Deputy Records
+  * Ability to set number of batch records
+* Verify and Confirm with identical addresses fix
+* Support for Financial Services objects
+* New Session Id local setup for Security purposes
+* Sandboxes initially turned off for verifications
+* New License field to specify Smarty.com package
+* New Smarty.com International Autocomplete support
+* Blocked IP Address Timeout handling
+* Support for US Territories with US Smarty.com API
+* 2-char vs 3-char country fix for International verifications
 * Misc. bug fixes
