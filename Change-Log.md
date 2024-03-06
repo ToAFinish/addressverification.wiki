@@ -441,6 +441,7 @@
 10/19/2023 to 2/27/2024
 
 * Security Fixes
+* Full support for new Smarty.com Core API
 * Newly rewritten Batch Job module
   * Deputy Records
   * Ability to set number of batch records
