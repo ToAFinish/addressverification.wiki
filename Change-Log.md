@@ -437,8 +437,8 @@
 * Security Improvements
 * New Feature Testing
 
-# 6.34 MAJOR RELEASE (to 6.34.26)
-10/19/2023 to 2/27/2024
+# 6.34 MAJOR RELEASE (to 6.34.29)
+10/19/2023 to 4/19/2024
 
 * Security Fixes
 * Full support for new Smarty.com Core API
@@ -453,5 +453,7 @@
 * New Smarty.com International Autocomplete support
 * Blocked IP Address Timeout handling
 * Support for US Territories with US Smarty.com API
+* US Territories handling option (limited release)
+* Copy Account to Contact Error handling
 * 2-char vs 3-char country fix for International verifications
 * Misc. bug fixes
