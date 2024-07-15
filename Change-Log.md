@@ -437,8 +437,8 @@
 * Security Improvements
 * New Feature Testing
 
-# 6.34 MAJOR RELEASE (to 6.34.29)
-10/19/2023 to 4/19/2024
+# 6.34 MAJOR RELEASE (to 6.34.58)
+10/19/2023 to 7/10/2024
 
 * Security Fixes
 * Full support for new Smarty.com Core API
@@ -456,4 +456,14 @@
 * US Territories handling option (limited release)
 * Copy Account to Contact Error handling
 * 2-char vs 3-char country fix for International verifications
+* Changed "Turn off all Triggers" option to ignore Flows
+* New "Clean Up" option for failed Batch Jobs
+* Code streamlining for CPU load reduction
 * Misc. bug fixes
+
+# 6.37 LIMITED RELEASE (to 6.37.19)
+4/4/2024 to 7/11/2024
+
+* Support for the new Smarty.com Data Enrichment API
+* Configure page redesign, part 1
+
