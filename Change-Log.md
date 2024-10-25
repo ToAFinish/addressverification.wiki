@@ -437,8 +437,8 @@
 * Security Improvements
 * New Feature Testing
 
-# 6.34 MAJOR RELEASE (to 6.34.58)
-10/19/2023 to 7/10/2024
+# 6.34 MAJOR RELEASE (to 6.34.66)
+10/19/2023 to 10/11/2024
 
 * Security Fixes
 * Full support for new Smarty.com Core API
@@ -460,10 +460,13 @@
 * New "Clean Up" option for failed Batch Jobs
 * Code streamlining for CPU load reduction
 * Misc. bug fixes
+* More addresses included in "Confirmed - May be Undeliverable" status
+* Verifications without street allowed in Batch Jobs
 
-# 6.37 LIMITED RELEASE (to 6.37.19)
-4/4/2024 to 7/11/2024
+# 6.37 LIMITED RELEASE (to 6.37.28)
+4/4/2024 to 10/25/2024
 
 * Support for the new Smarty.com Data Enrichment API
 * Configure page redesign, part 1
+* Named Credential fixes for Autocomplete
 
