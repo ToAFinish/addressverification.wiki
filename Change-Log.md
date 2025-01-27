@@ -437,8 +437,8 @@
 * Security Improvements
 * New Feature Testing
 
-# 6.34 MAJOR RELEASE (to 6.34.66)
-10/19/2023 to 10/11/2024
+# 6.34 MAJOR RELEASE (to 6.34.69)
+10/19/2023 to 11/24/2024
 
 * Security Fixes
 * Full support for new Smarty.com Core API
@@ -463,10 +463,22 @@
 * More addresses included in "Confirmed - May be Undeliverable" status
 * Verifications without street allowed in Batch Jobs
 
-# 6.37 LIMITED RELEASE (to 6.37.28)
-4/4/2024 to 10/25/2024
+# 6.37 CURRENT STABLE RELEASE (to 6.37.33)
+4/4/2024 to 1/23/2025
 
 * Support for the new Smarty.com Data Enrichment API
 * Configure page redesign, part 1
 * Named Credential fixes for Autocomplete
+* Deputy record deletions for open records older than 7 days
+* Support for new standard SourceSystemIdentifier field
+* Tweaking field security for Community (Digital Experience) users
+* Support for International Smarty.com plans without geo-location
+* Support for US Standard Smarty.com plans
 
+# 6.42 PRE-MAJOR RELEASE (to 6.42.5)
+1/15/2025 to 1/27/2025
+
+* Security Fixes
+* All components updated to Salesforce API 60.0+ (one exception)
+* New real-time mapping components for Smarty.com Enhanced APIs
+* Improvements in errors reported via email (cut down on repeated emails)
