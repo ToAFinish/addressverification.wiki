@@ -474,6 +474,7 @@
 * Tweaking field security for Community (Digital Experience) users
 * Support for International Smarty.com plans without geo-location
 * Support for US Standard Smarty.com plans
+* Site Guest user verification adjustments (req. Org-wide email address)
 * Duplicate record blocking fix
 
 # 6.42 PRE-MAJOR RELEASE (to 6.42.10)
