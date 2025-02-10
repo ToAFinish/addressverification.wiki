@@ -463,8 +463,8 @@
 * More addresses included in "Confirmed - May be Undeliverable" status
 * Verifications without street allowed in Batch Jobs
 
-# 6.37 CURRENT STABLE RELEASE (to 6.37.33)
-4/4/2024 to 1/23/2025
+# 6.37 CURRENT STABLE RELEASE (to 6.37.40)
+4/4/2024 to 2/7/2025
 
 * Support for the new Smarty.com Data Enrichment API
 * Configure page redesign, part 1
@@ -474,9 +474,10 @@
 * Tweaking field security for Community (Digital Experience) users
 * Support for International Smarty.com plans without geo-location
 * Support for US Standard Smarty.com plans
+* Duplicate record blocking fix
 
-# 6.42 PRE-MAJOR RELEASE (to 6.42.5)
-1/15/2025 to 1/27/2025
+# 6.42 PRE-MAJOR RELEASE (to 6.42.10)
+1/15/2025 to 2/4/2025
 
 * Security Fixes
 * All components updated to Salesforce API 60.0+ (one exception)
