@@ -448,7 +448,6 @@
 * Verify and Confirm with identical addresses fix
 * Support for Financial Services objects
 * New Session Id local setup for Security purposes
-* Sandboxes initially turned off for verifications
 * New License field to specify Smarty.com package
 * New Smarty.com International Autocomplete support
 * Blocked IP Address Timeout handling
@@ -463,8 +462,8 @@
 * More addresses included in "Confirmed - May be Undeliverable" status
 * Verifications without street allowed in Batch Jobs
 
-# 6.37 CURRENT STABLE RELEASE (to 6.37.40)
-4/4/2024 to 2/7/2025
+# 6.37 CURRENT STABLE RELEASE (to 6.37.42)
+4/4/2024 to 2/18/2025
 
 * Support for the new Smarty.com Data Enrichment API
 * Configure page redesign, part 1
@@ -477,10 +476,22 @@
 * Site Guest user verification adjustments (req. Org-wide email address)
 * Duplicate record blocking fix
 
-# 6.42 PRE-MAJOR RELEASE (to 6.42.10)
-1/15/2025 to 2/4/2025
+# 6.42 NEW FEATURE LIMITED RELEASE (to 6.42.14)
+1/15/2025 to 3/12/2025
 
 * Security Fixes
 * All components updated to Salesforce API 60.0+ (one exception)
 * New real-time mapping components for Smarty.com Enhanced APIs
 * Improvements in errors reported via email (cut down on repeated emails)
+
+# 6.44 NEW FEATURE LIMITED RELEASE (to 6.44.13)
+3/25/2025 to 5/16/2025
+
+* Improved Contact Us emails
+* Enrichment API trigger automation
+* Enrichment API Financial one-many records
+* Enrichment API Front-end Mapping tool
+* Feature parameters for back-end moderation
+* Sandboxes initially turned off for verifications
+* New AutoCompleteAddress Lighting Component (only address edits)
+
