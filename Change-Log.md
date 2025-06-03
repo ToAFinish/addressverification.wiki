@@ -495,5 +495,6 @@
 * Feature parameters for back-end moderation
 * Sandboxes initially turned off for verifications
 * New AutoCompleteAddress Lighting Component (only address edits)
+* Script version updates
+* Autocomplete sessions id script error fix
 * Missing Geolocation fix
-
