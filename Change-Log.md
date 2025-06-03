@@ -462,8 +462,8 @@
 * More addresses included in "Confirmed - May be Undeliverable" status
 * Verifications without street allowed in Batch Jobs
 
-# 6.37 CURRENT STABLE RELEASE (to 6.37.42)
-4/4/2024 to 2/18/2025
+# 6.37 CURRENT STABLE RELEASE (to 6.37.44)
+4/4/2024 to 6/2/2025
 
 * Support for the new Smarty.com Data Enrichment API
 * Configure page redesign, part 1
@@ -475,6 +475,7 @@
 * Support for US Standard Smarty.com plans
 * Site Guest user verification adjustments (req. Org-wide email address)
 * Duplicate record blocking fix
+* Missing Geolocation fix
 
 # 6.42 NEW FEATURE LIMITED RELEASE (to 6.42.14)
 1/15/2025 to 3/12/2025
@@ -484,8 +485,8 @@
 * New real-time mapping components for Smarty.com Enhanced APIs
 * Improvements in errors reported via email (cut down on repeated emails)
 
-# 6.44 NEW FEATURE LIMITED RELEASE (to 6.44.13)
-3/25/2025 to 5/16/2025
+# 6.44 NEW FEATURE LIMITED RELEASE (to 6.44.21)
+3/25/2025 to 6/3/2025
 
 * Improved Contact Us emails
 * Enrichment API trigger automation
@@ -494,4 +495,5 @@
 * Feature parameters for back-end moderation
 * Sandboxes initially turned off for verifications
 * New AutoCompleteAddress Lighting Component (only address edits)
+* Missing Geolocation fix
 
