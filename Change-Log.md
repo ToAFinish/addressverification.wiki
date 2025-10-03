@@ -485,8 +485,8 @@
 * New real-time mapping components for Smarty.com Enhanced APIs
 * Improvements in errors reported via email (cut down on repeated emails)
 
-# 6.44 NEW FEATURE LIMITED RELEASE (to 6.44.37)
-3/25/2025 to 9/18/2025
+# 6.44 NEW FEATURE LIMITED RELEASE (to 6.44.38)
+3/25/2025 to 10/3/2025
 
 * Improved Contact Us emails
 * Enrichment API trigger automation
@@ -502,5 +502,5 @@
 * Bug with Production org tagged as a sandbox
 * Misc fixes for latest SF release
 * Geocoding in Batch Jobs fixed to be used based on license
-
-
+* Fixed queueable Batch Job chaining issue
+* Fixed bug with "Unexpected character ('B'" 
