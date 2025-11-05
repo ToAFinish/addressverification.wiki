@@ -504,3 +504,12 @@
 * Geocoding in Batch Jobs fixed to be used based on license
 * Fixed queueable Batch Job chaining issue
 * Fixed bug with "Unexpected character ('B'" 
+
+# 7.0 CURRENT STABLE RELEASE (to 7.0.4)
+10/6/2025 to 11/5/2025
+
+* All fixes and version updates from prior versions
+* New "Our Apps" screen
+* New branding
+* New Implementation guide
+
