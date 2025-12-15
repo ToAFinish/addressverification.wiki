@@ -505,8 +505,8 @@
 * Fixed queueable Batch Job chaining issue
 * Fixed bug with "Unexpected character ('B'" 
 
-# 7.0 CURRENT STABLE RELEASE (to 7.0.19)
-10/6/2025 to 12/10/2025
+# 7.0 CURRENT STABLE RELEASE (to 7.0.22)
+10/6/2025 to 12/11/2025
 
 * All fixes and version updates from prior versions
 * New "Our Apps" screen
