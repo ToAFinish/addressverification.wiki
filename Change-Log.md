@@ -505,8 +505,8 @@
 * Fixed queueable Batch Job chaining issue
 * Fixed bug with "Unexpected character ('B'" 
 
-# 7.0 CURRENT STABLE RELEASE (to 7.0.22)
-10/6/2025 to 12/11/2025
+# 7.0 CURRENT STABLE RELEASE (to 7.0.23)
+10/6/2025 to 12/22/2025
 
 * All fixes and version updates from prior versions
 * New "Our Apps" screen
@@ -519,4 +519,8 @@
 * Account object mapping restriction when State/Country picklists on
 * Phone verification with Person Accounts fixes
 * Enhanced address matching for Flow plugins
+* Option to clear mapped fields upon change of verified email
+* Option to clear mapped fields upon change of verified phone
+* Fix for email un-verification on Person Accounts
+
 
