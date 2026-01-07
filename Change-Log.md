@@ -505,8 +505,8 @@
 * Fixed queueable Batch Job chaining issue
 * Fixed bug with "Unexpected character ('B'" 
 
-# 7.0 CURRENT STABLE RELEASE (to 7.0.26)
-10/6/2025 to 1/2/2026
+# 7.0 CURRENT STABLE RELEASE (to 7.0.31)
+10/6/2025 to 1/7/2026
 
 * All fixes and version updates from prior versions
 * New "Our Apps" screen
@@ -524,3 +524,4 @@
 * Fix for email un-verification on Person Accounts
 * Improved handling of "ambiguous" International address results
 * Improved handling of partial International verifications
+* Fix for International Autocomplete not working in some orgs
