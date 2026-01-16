@@ -1,0 +1,1 @@
+* Releases marked "if needed" indicate that there will be a major release on this schedule only IF this update is deemed necessary due to the upcoming Salesforce release.  Our team actively tests in pre-release orgs before the general Salesforce releases, and usually major releases are not necessary.
