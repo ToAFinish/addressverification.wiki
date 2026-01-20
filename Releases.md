@@ -1,6 +1,6 @@
 # Spring '26
 
-* Fri, Jan 31, 2026	Address Verification Spring '26 Compatibility Release (Sandboxes) (1) if needed
+* Fri, Jan 30, 2026	Address Verification Spring '26 Compatibility Release (Sandboxes) (1) if needed
 * Fri, Feb 6, 2026	Address Verification Spring '26 Compatibility Release (Production) (1) if needed
 * Sat, Feb 21, 2026	_Salesforce Spring '26 Major Release_
 
