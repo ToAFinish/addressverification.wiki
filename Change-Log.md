@@ -505,8 +505,8 @@
 * Fixed queueable Batch Job chaining issue
 * Fixed bug with "Unexpected character ('B'" 
 
-# 7.0 CURRENT STABLE RELEASE (to 7.0.31)
-10/6/2025 to 1/7/2026
+# 7.0 STABLE RELEASE (to 7.0.32)
+10/6/2025 to 1/13/2026
 
 * All fixes and version updates from prior versions
 * New "Our Apps" screen
@@ -525,3 +525,8 @@
 * Improved handling of "ambiguous" International address results
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
+
+# 7.1 CURRENT STABLE RELEASE (to 7.1.0)
+1/23/2026 to 1/23/2026
+
+* Support for International AutoComplete in custom Lightning components
