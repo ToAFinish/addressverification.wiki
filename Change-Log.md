@@ -530,3 +530,4 @@
 1/23/2026 to 1/23/2026
 
 * Support for International AutoComplete in custom Lightning components
+* Salesforce Spring '26 release tested
