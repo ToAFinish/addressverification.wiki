@@ -531,3 +531,4 @@
 
 * Support for International AutoComplete in custom Lightning components
 * Salesforce Spring '26 release tested
+* New version of Contact Us page
