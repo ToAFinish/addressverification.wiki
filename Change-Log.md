@@ -526,9 +526,12 @@
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
 
-# 7.1 CURRENT STABLE RELEASE (to 7.1.2)
-1/23/2026 to 2/4/2026
+# 7.1 CURRENT STABLE RELEASE (to 7.1.5)
+1/23/2026 to 2/10/2026
 
 * Support for International AutoComplete in custom Lightning components
 * Salesforce Spring '26 release tested
 * New version of Contact Us page
+* Fix for some orgs not being able to run batch jobs
+
+
