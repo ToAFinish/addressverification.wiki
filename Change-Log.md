@@ -526,12 +526,13 @@
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
 
-# 7.1 CURRENT STABLE RELEASE (to 7.1.6)
-1/23/2026 to 2/11/2026
+# 7.1 CURRENT STABLE RELEASE (to 7.1.7)
+1/23/2026 to 3/9/2026
 
 * Support for International AutoComplete in custom Lightning components
 * Salesforce Spring '26 release tested
 * New version of Contact Us page
 * Fix for some orgs not being able to run batch jobs
-
+* Batch Verification Tracker component run on Insert
+* Fix for addresses with backslash ( \ ) in address
 
