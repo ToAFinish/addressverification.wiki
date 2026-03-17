@@ -537,3 +537,4 @@
 * Fix for addresses with backslash ( \ ) in address
 * Improved functionality for Background Verification Tracker
 * Fix for background verifications (with multi-address records)
+* Surfacing of "Chain Apex Jobs" option on Configure page
