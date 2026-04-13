@@ -526,8 +526,8 @@
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
 
-# 7.1 CURRENT STABLE RELEASE (to 7.1.8)
-1/23/2026 to 3/16/2026
+# 7.1 CURRENT STABLE RELEASE (to 7.1.11)
+1/23/2026 to 4/13/2026
 
 * Support for International AutoComplete in custom Lightning components
 * Salesforce Spring '26 release tested
@@ -538,3 +538,5 @@
 * Improved functionality for Background Verification Tracker
 * Fix for background verifications (with multi-address records)
 * Surfacing of "Chain Apex Jobs" option on Configure page
+* Fix for some international addresses with secondary street numbers
+* Fix for international batch jobs skipping addresses with no province/state
