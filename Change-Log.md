@@ -526,8 +526,8 @@
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
 
-# 7.1 CURRENT STABLE RELEASE (to 7.1.17)
-1/23/2026 to 4/24/2026
+# 7.1 CURRENT STABLE RELEASE (to 7.1.20)
+1/23/2026 to 5/28/2026
 
 * Support for International AutoComplete in custom Lightning components
 * Salesforce Spring '26 release tested
@@ -542,3 +542,4 @@
 * Fix for international batch jobs skipping addresses with no province/state
 * Fix for a bug which sometimes prevented scheduled batch jobs from running
 * Fix for bug with secondary information on certain addresses 
+* Update Financial enrichment data to match Smarty API changes
