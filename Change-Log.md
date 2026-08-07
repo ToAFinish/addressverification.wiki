@@ -526,7 +526,7 @@
 * Improved handling of partial International verifications
 * Fix for International Autocomplete not working in some orgs
 
-# 7.1 CURRENT STABLE RELEASE (to 7.1.20)
+# 7.1 STABLE RELEASE (to 7.1.20)
 1/23/2026 to 5/28/2026
 
 * Support for International AutoComplete in custom Lightning components
@@ -543,3 +543,14 @@
 * Fix for a bug which sometimes prevented scheduled batch jobs from running
 * Fix for bug with secondary information on certain addresses 
 * Update Financial enrichment data to match Smarty API changes
+
+# 7.2 CURRENT STABLE RELEASE (to 7.2.11)
+5/29/2026 to 7/31/2026
+
+* Fix for more complete shut off of sandboxes when not turned on
+* Fix for addresses with apostrophes
+* New option to use IANA time zones
+* New option to use regular time zone names when using IANA time zones
+* Update to Autocomplete to include zip code, and improved formatting
+* Switch to using much improved (and more often updated) source for International phone verifications
+* Misc. bug fixes and code improvements
