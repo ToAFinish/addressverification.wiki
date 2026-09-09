@@ -554,3 +554,12 @@
 * Update to Autocomplete to include zip code, and improved formatting
 * Switch to using much improved (and more often updated) source for International phone verifications
 * Misc. bug fixes and code improvements
+
+# 7.3 NEW RELEASE (to 7.3.1)
+
+* Certification to run on Winter '27 of Salesforce
+* New LWC component for in-line verification of Addresses (with Autocomplete) 
+* New LWC component for in-line verification of Emails
+* New LWC component for in-line verification of Phones
+* Fix for the "Check for Existing Addresses" option not working in some scenarios
+
