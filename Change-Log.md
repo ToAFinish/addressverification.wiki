@@ -556,6 +556,7 @@
 * Misc. bug fixes and code improvements
 
 # 7.3 NEW RELEASE (to 7.3.1)
+9/8/2026 to 9/9/2026
 
 * Certification to run on Winter '27 of Salesforce
 * New LWC component for in-line verification of Addresses (with Autocomplete) 
