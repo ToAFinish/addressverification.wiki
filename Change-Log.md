@@ -555,8 +555,8 @@
 * Switch to using much improved (and more often updated) source for International phone verifications
 * Misc. bug fixes and code improvements
 
-# 7.3 NEW RELEASE (to 7.3.2)
-9/8/2026 to 9/9/2026
+# 7.3 NEW RELEASE (to 7.3.3)
+9/8/2026 to 9/11/2026
 
 * Certification to run on Winter '27 of Salesforce (7.3.1)
 * New LWC component for in-line verification of Addresses (with Autocomplete) (7.3.1)
@@ -564,3 +564,5 @@
 * New LWC component for in-line verification of Phones (7.3.1)
 * Fix for the "Check for Existing Addresses" option not working in some scenarios (7.3.1)
 * Update of permission sets to include all newer fields (7.3.2)
+* Updates to the implementation guide (7.3.3)
+* New data elements for City, County and State Nicknames when verifying addresses (7.3.3)
