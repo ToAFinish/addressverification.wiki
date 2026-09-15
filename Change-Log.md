@@ -567,4 +567,5 @@
 * Updates to the implementation guide (7.3.3)
 * New data elements for City, County and State Nicknames when verifying addresses (7.3.3)
 * Update to Smarty Address Enrichment API for Financial data (7.3.5)
+* Improved app stats performance (7.3.5)
 * Misc fixes
