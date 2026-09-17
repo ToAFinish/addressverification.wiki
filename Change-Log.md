@@ -555,8 +555,8 @@
 * Switch to using much improved (and more often updated) source for International phone verifications
 * Misc. bug fixes and code improvements
 
-# 7.3 NEW RELEASE (to 7.3.5)
-9/8/2026 to 9/15/2026
+# 7.3 NEW RELEASE (to 7.3.6)
+9/8/2026 to 9/17/2026
 
 * Certification to run on Winter '27 of Salesforce (7.3.1)
 * New LWC component for in-line verification of Addresses (with Autocomplete) (7.3.1)
