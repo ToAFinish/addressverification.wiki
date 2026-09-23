@@ -555,8 +555,8 @@
 * Switch to using much improved (and more often updated) source for International phone verifications
 * Misc. bug fixes and code improvements
 
-# 7.3 NEW RELEASE (to 7.3.6)
-9/8/2026 to 9/17/2026
+# 7.3 NEW RELEASE (to 7.3.8)
+9/8/2026 to 9/23/2026
 
 * Certification to run on Winter '27 of Salesforce (7.3.1)
 * New LWC component for in-line verification of Addresses (with Autocomplete) (7.3.1)
@@ -568,4 +568,5 @@
 * New data elements for City, County and State Nicknames when verifying addresses (7.3.3)
 * Update to Smarty Address Enrichment API for Financial data (7.3.5)
 * Improved app stats performance (7.3.5)
+* Removed duplicate option on Configure page (7.3.8)
 * Misc fixes
