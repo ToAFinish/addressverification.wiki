@@ -572,3 +572,5 @@
 * Added "Stop at Duplicate Alerts" option for blocking verifications on duplicate alerts (7.3.9)
 * Fixes for Smarty issue with states/administrative areas in India (7.3.13)
 * Misc fixes
+
+Future changes moved to our new change log: https://www.toafinish.com/support/changes/address-verification/
