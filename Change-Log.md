@@ -555,8 +555,8 @@
 * Switch to using much improved (and more often updated) source for International phone verifications
 * Misc. bug fixes and code improvements
 
-# 7.3 NEW RELEASE (to 7.3.9)
-9/8/2026 to 9/24/2026
+# 7.3 NEW RELEASE (to 7.3.13)
+9/8/2026 to 10/6/2026
 
 * Certification to run on Winter '27 of Salesforce (7.3.1)
 * New LWC component for in-line verification of Addresses (with Autocomplete) (7.3.1)
@@ -570,4 +570,5 @@
 * Improved app stats performance (7.3.5)
 * Removed "Treat US Territories as USA" duplicate option on Configure page (7.3.8)
 * Added "Stop at Duplicate Alerts" option for blocking verifications on duplicate alerts (7.3.9)
+* Fixes for Smarty issue with states/administrative areas in India (7.3.13)
 * Misc fixes
